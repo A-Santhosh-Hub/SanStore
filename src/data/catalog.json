@@ -1,0 +1,3217 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-12-17T15:16:49.993Z",
+  "totals": {
+    "apps": 68,
+    "published": 42,
+    "by_platform": {
+      "android": 5,
+      "windows": 4,
+      "web": 34
+    },
+    "downloads": 35
+  },
+  "categories": [
+    "Communication",
+    "Developer Tools",
+    "Games & Performance",
+    "Social / Business",
+    "Tools",
+    "Web Apps"
+  ],
+  "apps": [
+    {
+      "id": "sanfile",
+      "slug": "sanfile",
+      "name": "SanFile",
+      "tagline": "Rust + GPU powered Android file manager with a smart cleaner.",
+      "summary": "Native Android file manager: Rust (Rayon) core, OpenGL ES GPU compute, AGSL shaders, Jetpack Compose. Smart storage cleaner with duplicates, large files, temp and empty-folder detection.",
+      "kind": "app",
+      "status": "published",
+      "featured": true,
+      "category": "Tools",
+      "tags": [
+        "file manager",
+        "rust",
+        "kotlin"
+      ],
+      "version": "1.0.0",
+      "platforms": [
+        "android"
+      ],
+      "repo": {
+        "name": "SanFile-Manager-Android-Rust",
+        "url": "https://github.com/A-Santhosh-Hub/SanFile-Manager-Android-Rust",
+        "stars": 0,
+        "pushed_at": "2026-12-17T09:59:11Z",
+        "language": "Kotlin"
+      },
+      "links": {
+        "live": null,
+        "homepage": null,
+        "docs": null
+      },
+      "media": {
+        "icon": null,
+        "screenshots": []
+      },
+      "releases": [
+        {
+          "version": "v1.0.0",
+          "published_at": "2026-12-17T09:59:11Z",
+          "url": "https://github.com/A-Santhosh-Hub/SanFile-Manager-Android-Rust/releases/tag/v1.0.0",
+          "prerelease": false
+        }
+      ],
+      "downloads": [
+        {
+          "platform": "android",
+          "label": "APK v1.0.0",
+          "url": "https://github.com/A-Santhosh-Hub/SanFile-Manager-Android-Rust/releases/download/v1.0.0/SanFile-v1.0.0-release.apk",
+          "type": "apk",
+          "size_bytes": 3536284,
+          "sha256": "e914c68b179765ad20c71fd6cc885697b417cda98e509a213582834f0c706177",
+          "canonical": true,
+          "source": "github-release",
+          "download_count": 1,
+          "signature": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "callmind",
+      "slug": "callmind",
+      "name": "CallMind",
+      "tagline": "Your calls. Your memory. Your next move.",
+      "summary": "Call companion and full phone app: post-call notes, reminders, quick replies, call blocking, dialer and in-call screen. Private and offline.",
+      "kind": "app",
+      "status": "published",
+      "featured": true,
+      "category": "Communication",
+      "tags": [
+        "dialer",
+        "kotlin",
+        "offline"
+      ],
+      "version": "2.0",
+      "platforms": [
+        "android"
+      ],
+      "repo": {
+        "name": "CallMind",
+        "url": "https://github.com/A-Santhosh-Hub/CallMind",
+        "stars": 5,
+        "pushed_at": "2026-10-29T14:34:48Z",
+        "language": "Kotlin"
+      },
+      "links": {
+        "live": null,
+        "homepage": null,
+        "docs": null
+      },
+      "media": {
+        "icon": null,
+        "screenshots": []
+      },
+      "releases": [
+        {
+          "version": "CallMind",
+          "published_at": "2026-10-29T14:33:10Z",
+          "url": "https://github.com/A-Santhosh-Hub/CallMind/releases/tag/CallMind",
+          "prerelease": false
+        }
+      ],
+      "downloads": [
+        {
+          "platform": "android",
+          "label": "APK v2.0",
+          "url": "https://github.com/A-Santhosh-Hub/CallMind/releases/download/CallMind/CallMind-v2.0-release.apk",
+          "type": "apk",
+          "size_bytes": 1819678,
+          "sha256": "78342288bbe6fb4ff6768def391cc8fa27d553b5d75bcac04b9f8075bd0a7ea5",
+          "canonical": true,
+          "source": "github-release",
+          "download_count": 7,
+          "signature": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sanden",
+      "slug": "sanden",
+      "name": "SanDen",
+      "tagline": "Phone ⇄ PC sharing over your own Wi-Fi. No cloud, no account.",
+      "summary": "Phone-to-PC sharing over your own Wi-Fi or USB: text, links, clipboard, large files; private vault. No cloud, no account.",
+      "kind": "app",
+      "status": "published",
+      "featured": true,
+      "category": "Tools",
+      "tags": [
+        "transfer",
+        "lan",
+        "vault"
+      ],
+      "version": "2.1.0",
+      "platforms": [
+        "android",
+        "windows"
+      ],
+      "repo": {
+        "name": "SanDen-Continuity-Hub",
+        "url": "https://github.com/A-Santhosh-Hub/SanDen-Continuity-Hub",
+        "stars": 5,
+        "pushed_at": "2026-12-07T14:37:01Z",
+        "language": "Kotlin"
+      },
+      "links": {
+        "live": null,
+        "homepage": null,
+        "docs": null
+      },
+      "media": {
+        "icon": null,
+        "screenshots": []
+      },
+      "releases": [
+        {
+          "version": "v2.1.0",
+          "published_at": "2026-12-07T14:37:01Z",
+          "url": "https://github.com/A-Santhosh-Hub/SanDen-Continuity-Hub/releases/tag/v2.1.0",
+          "prerelease": false
+        },
+        {
+          "version": "SanDen-Continuity-Hub",
+          "published_at": "2026-11-26T17:17:40Z",
+          "url": "https://github.com/A-Santhosh-Hub/SanDen-Continuity-Hub/releases/tag/SanDen-Continuity-Hub",
+          "prerelease": false
+        }
+      ],
+      "downloads": [
+        {
+          "platform": "android",
+          "label": "APK v2.1.0",
+          "url": "https://github.com/A-Santhosh-Hub/SanDen-Continuity-Hub/releases/download/v2.1.0/SanDen-v2.1.0-release.apk",
+          "type": "apk",
+          "size_bytes": 10525356,
+          "sha256": "29127667dd74bdb7720bec9e7cfb5d05d696cb817f26e6208050c95c60723162",
+          "canonical": true,
+          "source": "github-release",
+          "download_count": 3,
+          "signature": "unknown"
+        },
+        {
+          "platform": "windows",
+          "label": "EXE v2.1.0",
+          "url": "https://github.com/A-Santhosh-Hub/SanDen-Continuity-Hub/releases/download/v2.1.0/SanDen-Desktop.exe",
+          "type": "exe",
+          "size_bytes": 75799067,
+          "sha256": "97e612ced9395b9a9ad8cd861c7e8f715775f6adaecd9d864121741a73d75341",
+          "canonical": true,
+          "source": "github-release",
+          "download_count": 2,
+          "signature": "unknown"
+        },
+        {
+          "platform": "source",
+          "label": "User guide (PDF)",
+          "url": "https://github.com/A-Santhosh-Hub/SanDen-Continuity-Hub/releases/download/v2.1.0/WORKFLOW.pdf",
+          "type": "doc",
+          "size_bytes": 104242,
+          "sha256": "75cc689ad7a5aa11795102c9cd32d921834a3f092dfcafa4372469de586badff",
+          "canonical": true,
+          "source": "github-release",
+          "download_count": 1,
+          "signature": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sancode-android",
+      "slug": "sancode-android",
+      "name": "SanCode (Android)",
+      "tagline": null,
+      "summary": "Offline code editor / text-to-all-text tool for Android (\"VS Code in mobile\").",
+      "kind": "app",
+      "status": "published",
+      "featured": true,
+      "category": "Developer Tools",
+      "tags": [
+        "editor",
+        "offline"
+      ],
+      "version": "1.0",
+      "platforms": [
+        "android"
+      ],
+      "repo": {
+        "name": "Text-to-all-Text",
+        "url": "https://github.com/A-Santhosh-Hub/Text-to-all-Text",
+        "stars": 16,
+        "pushed_at": "2026-07-04T15:01:37Z",
+        "language": "HTML"
+      },
+      "links": {
+        "live": null,
+        "homepage": null,
+        "docs": null
+      },
+      "media": {
+        "icon": null,
+        "screenshots": []
+      },
+      "releases": [
+        {
+          "version": "SanCode",
+          "published_at": "2026-07-04T15:01:37Z",
+          "url": "https://github.com/A-Santhosh-Hub/Text-to-all-Text/releases/tag/SanCode",
+          "prerelease": false
+        }
+      ],
+      "downloads": [
+        {
+          "platform": "android",
+          "label": "APK",
+          "url": "https://github.com/A-Santhosh-Hub/Text-to-all-Text/releases/download/SanCode/SanCode.apk",
+          "type": "apk",
+          "size_bytes": 5854703,
+          "sha256": "9045a81ed6490e78bb848c5512ada953b6a57a779e852f13d3c0e78c7ad0f9a6",
+          "canonical": true,
+          "source": "github-release",
+          "download_count": 0,
+          "signature": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "lowspecforge",
+      "slug": "lowspecforge",
+      "name": "LowSpecForge",
+      "tagline": "Play heavy offline PC games smoothly on low-spec PCs.",
+      "summary": "Rust + HLSL optimizer/launcher: lowers graphics settings (reversible), DX11/DXGI frame pacing proxy, HDD streaming help, frees background resources. Student project, work in progress.",
+      "kind": "app",
+      "status": "published",
+      "featured": true,
+      "category": "Games & Performance",
+      "tags": [
+        "rust",
+        "games",
+        "optimizer"
+      ],
+      "version": "1.0.0",
+      "platforms": [
+        "windows"
+      ],
+      "repo": {
+        "name": "Low-Spec-Forge",
+        "url": "https://github.com/A-Santhosh-Hub/Low-Spec-Forge",
+        "stars": 0,
+        "pushed_at": "2026-12-16T02:51:14Z",
+        "language": "Rust"
+      },
+      "links": {
+        "live": null,
+        "homepage": null,
+        "docs": null
+      },
+      "media": {
+        "icon": null,
+        "screenshots": []
+      },
+      "releases": [
+        {
+          "version": "v1.0.0",
+          "published_at": "2026-12-16T02:51:14Z",
+          "url": "https://github.com/A-Santhosh-Hub/Low-Spec-Forge/releases/tag/v1.0.0",
+          "prerelease": false
+        }
+      ],
+      "downloads": [
+        {
+          "platform": "windows",
+          "label": "EXE v1.0.0",
+          "url": "https://github.com/A-Santhosh-Hub/Low-Spec-Forge/releases/download/v1.0.0/LowSpecForge-v1.0.0.exe",
+          "type": "exe",
+          "size_bytes": 8121344,
+          "sha256": "469d8559520fbc084f726a806f342312e90ec13300a6dc6746ee1c94b8a3eafc",
+          "canonical": true,
+          "source": "github-release",
+          "download_count": 1,
+          "signature": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sanserver",
+      "slug": "sanserver",
+      "name": "SanServer",
+      "tagline": "High-speed resumable two-way file and folder transfer server.",
+      "summary": "Fast resumable two-way file and folder transfer server (FastAPI + vanilla JS), NTFS sparse I/O, adaptive multi-stream, SSE dashboard, passcode vault. Standalone EXE.",
+      "kind": "app",
+      "status": "published",
+      "featured": false,
+      "category": "Tools",
+      "tags": [
+        "transfer",
+        "fastapi"
+      ],
+      "version": "3.3.0",
+      "platforms": [
+        "windows"
+      ],
+      "repo": {
+        "name": "sanserver-upload",
+        "url": "https://github.com/A-Santhosh-Hub/sanserver-upload",
+        "stars": 5,
+        "pushed_at": "2026-12-06T23:18:23Z",
+        "language": "JavaScript"
+      },
+      "links": {
+        "live": null,
+        "homepage": null,
+        "docs": null
+      },
+      "media": {
+        "icon": null,
+        "screenshots": []
+      },
+      "releases": [
+        {
+          "version": "v3.3.0",
+          "published_at": "2026-12-06T23:18:23Z",
+          "url": "https://github.com/A-Santhosh-Hub/sanserver-upload/releases/tag/v3.3.0",
+          "prerelease": false
+        }
+      ],
+      "downloads": [
+        {
+          "platform": "windows",
+          "label": "EXE v3.3.0",
+          "url": "https://github.com/A-Santhosh-Hub/sanserver-upload/releases/download/v3.3.0/SanServer.exe",
+          "type": "exe",
+          "size_bytes": 29146394,
+          "sha256": "87e5313d8335edff02221bd69d6a30c9930dcdc2277d194d2af7557dd8bf7cf0",
+          "canonical": true,
+          "source": "github-release",
+          "download_count": 1,
+          "signature": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sancode-desktop",
+      "slug": "sancode-desktop",
+      "name": "SanCode (VS Code Edition)",
+      "tagline": null,
+      "summary": "Desktop text/code tool \"Text to All Text – VS Code Edition\".",
+      "kind": "tool",
+      "status": "review",
+      "featured": false,
+      "category": "Developer Tools",
+      "tags": [
+        "editor"
+      ],
+      "version": "2.1",
+      "platforms": [
+        "windows"
+      ],
+      "repo": {
+        "name": "Software-s",
+        "url": "https://github.com/A-Santhosh-Hub/Software-s",
+        "stars": 10,
+        "pushed_at": "2026-05-12T16:17:42Z",
+        "language": null
+      },
+      "links": {
+        "live": null,
+        "homepage": null,
+        "docs": null
+      },
+      "media": {
+        "icon": null,
+        "screenshots": []
+      },
+      "releases": [
+        {
+          "version": "v1.0.0",
+          "published_at": "2026-04-09T23:53:47Z",
+          "url": "https://github.com/A-Santhosh-Hub/Software-s/releases/tag/v1.0.0",
+          "prerelease": false
+        }
+      ],
+      "downloads": [
+        {
+          "platform": "windows",
+          "label": "EXE v2.1",
+          "url": "https://github.com/A-Santhosh-Hub/Software-s/releases/download/v1.0.0/SanCodev.2.1.exe",
+          "type": "exe",
+          "size_bytes": 16109470,
+          "sha256": "1904f6b3e1c2f2ae9087986287191ca1acc2791cdbd5c52a3128e2ddc6364005",
+          "canonical": true,
+          "source": "github-release",
+          "download_count": 1,
+          "signature": "unknown"
+        },
+        {
+          "platform": "windows",
+          "label": "EXE v2",
+          "url": "https://github.com/A-Santhosh-Hub/Software-s/releases/download/v1.0.0/SanCode_V2.exe",
+          "type": "exe",
+          "size_bytes": 16082638,
+          "sha256": "054926591c0fd3f6c31f35b1c70f3636fad5a4141c9f5bfb4ecc51eaae1e2d72",
+          "canonical": true,
+          "source": "github-release",
+          "download_count": 2,
+          "signature": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sanstructure",
+      "slug": "sanstructure",
+      "name": "SanStructure",
+      "tagline": null,
+      "summary": "Project structure generator.",
+      "kind": "tool",
+      "status": "review",
+      "featured": false,
+      "category": "Developer Tools",
+      "tags": [
+        "generator"
+      ],
+      "version": "1.0",
+      "platforms": [
+        "windows"
+      ],
+      "repo": {
+        "name": "Software-s",
+        "url": "https://github.com/A-Santhosh-Hub/Software-s",
+        "stars": 10,
+        "pushed_at": "2026-05-12T16:17:42Z",
+        "language": null
+      },
+      "links": {
+        "live": null,
+        "homepage": null,
+        "docs": null
+      },
+      "media": {
+        "icon": null,
+        "screenshots": []
+      },
+      "releases": [
+        {
+          "version": "v1.0.0",
+          "published_at": "2026-04-09T23:53:47Z",
+          "url": "https://github.com/A-Santhosh-Hub/Software-s/releases/tag/v1.0.0",
+          "prerelease": false
+        }
+      ],
+      "downloads": [
+        {
+          "platform": "windows",
+          "label": "EXE",
+          "url": "https://github.com/A-Santhosh-Hub/Software-s/releases/download/v1.0.0/SanStructure.exe",
+          "type": "exe",
+          "size_bytes": 15980392,
+          "sha256": "6536bb79343d987fb8b812782f2e0b23a7521b9a93fde6b769750059d6ba32d2",
+          "canonical": true,
+          "source": "github-release",
+          "download_count": 3,
+          "signature": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "html-to-apk-builder",
+      "slug": "html-to-apk-builder",
+      "name": "HTML to APK Builder",
+      "tagline": "Turn any HTML website into an Android app.",
+      "summary": "Standalone Windows tool that turns any HTML/website into an Android app (APK).",
+      "kind": "tool",
+      "status": "published",
+      "featured": false,
+      "category": "Developer Tools",
+      "tags": [
+        "converter",
+        "html",
+        "apk"
+      ],
+      "version": "5.1.0",
+      "platforms": [
+        "windows"
+      ],
+      "repo": {
+        "name": "HTML_to_APK_Converter-Using-Python-",
+        "url": "https://github.com/A-Santhosh-Hub/HTML_to_APK_Converter-Using-Python-",
+        "stars": 17,
+        "pushed_at": "2026-12-08T23:21:22Z",
+        "language": "C++"
+      },
+      "links": {
+        "live": null,
+        "homepage": null,
+        "docs": null
+      },
+      "media": {
+        "icon": null,
+        "screenshots": []
+      },
+      "releases": [
+        {
+          "version": "v5.1.0",
+          "published_at": "2026-12-08T23:21:23Z",
+          "url": "https://github.com/A-Santhosh-Hub/HTML_to_APK_Converter-Using-Python-/releases/tag/v5.1.0",
+          "prerelease": false
+        },
+        {
+          "version": "V5.1",
+          "published_at": "2026-12-08T02:05:00Z",
+          "url": "https://github.com/A-Santhosh-Hub/HTML_to_APK_Converter-Using-Python-/releases/tag/V5.1",
+          "prerelease": false
+        },
+        {
+          "version": "V1.1",
+          "published_at": "2026-12-08T01:09:17Z",
+          "url": "https://github.com/A-Santhosh-Hub/HTML_to_APK_Converter-Using-Python-/releases/tag/V1.1",
+          "prerelease": false
+        }
+      ],
+      "downloads": [
+        {
+          "platform": "windows",
+          "label": "EXE v5.1.0",
+          "url": "https://github.com/A-Santhosh-Hub/HTML_to_APK_Converter-Using-Python-/releases/download/v5.1.0/HtmlToApkBuilder.exe",
+          "type": "exe",
+          "size_bytes": 1529344,
+          "sha256": "488af1ba59487e2bcbc752dd1a52da007dc1030e73129945603856ededbb7140",
+          "canonical": true,
+          "source": "github-release",
+          "download_count": 3,
+          "signature": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "html-to-exe-converter",
+      "slug": "html-to-exe-converter",
+      "name": "SanStudio HTML to EXE Converter",
+      "tagline": null,
+      "summary": "Python tool converting HTML into a Windows EXE. Distributed as ZIP.",
+      "kind": "tool",
+      "status": "review",
+      "featured": false,
+      "category": "Developer Tools",
+      "tags": [
+        "converter",
+        "html",
+        "exe"
+      ],
+      "version": "1.0.0 (v2.1.0 build)",
+      "platforms": [
+        "windows"
+      ],
+      "repo": {
+        "name": "HTML_to_EXE_Converter-Using-Python",
+        "url": "https://github.com/A-Santhosh-Hub/HTML_to_EXE_Converter-Using-Python",
+        "stars": 12,
+        "pushed_at": "2026-03-28T16:38:56Z",
+        "language": "Python"
+      },
+      "links": {
+        "live": null,
+        "homepage": null,
+        "docs": null
+      },
+      "media": {
+        "icon": null,
+        "screenshots": []
+      },
+      "releases": [
+        {
+          "version": "v1.0.0",
+          "published_at": "2026-03-28T16:35:39Z",
+          "url": "https://github.com/A-Santhosh-Hub/HTML_to_EXE_Converter-Using-Python/releases/tag/v1.0.0",
+          "prerelease": false
+        }
+      ],
+      "downloads": [
+        {
+          "platform": "windows",
+          "label": "ZIP",
+          "url": "https://github.com/A-Santhosh-Hub/HTML_to_EXE_Converter-Using-Python/releases/download/v1.0.0/SanHTMLConverter_v2_1_0_fixed.zip",
+          "type": "zip",
+          "size_bytes": 33409,
+          "sha256": "c2b08646546c7958407ee50d1d17b0379d9481d9cb54231e122f1a9559cb7287",
+          "canonical": true,
+          "source": "github-release",
+          "download_count": 10,
+          "signature": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "alp-connect",
+      "slug": "alp-connect",
+      "name": "ALP Connect",
+      "tagline": "Official ALP Astrology Android app.",
+      "summary": "Official ALP Astrology Android app (Supabase backend). Source is private; repo hosts the signed APK and a release portal.",
+      "kind": "app",
+      "status": "published",
+      "featured": false,
+      "category": "Social / Business",
+      "tags": [
+        "alp"
+      ],
+      "version": "2.24",
+      "platforms": [
+        "android"
+      ],
+      "repo": {
+        "name": "alp-connect",
+        "url": "https://github.com/A-Santhosh-Hub/alp-connect",
+        "stars": 1,
+        "pushed_at": "2026-12-10T09:44:19Z",
+        "language": "HTML"
+      },
+      "links": {
+        "live": null,
+        "homepage": null,
+        "docs": null
+      },
+      "media": {
+        "icon": null,
+        "screenshots": []
+      },
+      "releases": [],
+      "downloads": [
+        {
+          "platform": "android",
+          "label": "APK v2.24",
+          "url": "https://github.com/A-Santhosh-Hub/alp-connect/raw/main/ALP-Connect.apk",
+          "type": "apk",
+          "size_bytes": 15818654,
+          "sha256": null,
+          "canonical": false,
+          "source": "repo-file",
+          "download_count": null,
+          "signature": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sanbar",
+      "slug": "sanbar",
+      "name": "SanBar",
+      "tagline": null,
+      "summary": "Android utility app (see repo).",
+      "kind": "app",
+      "status": "review",
+      "featured": false,
+      "category": "Tools",
+      "tags": [],
+      "version": "1.0",
+      "platforms": [
+        "android"
+      ],
+      "repo": {
+        "name": "Android_Application",
+        "url": "https://github.com/A-Santhosh-Hub/Android_Application",
+        "stars": 16,
+        "pushed_at": "2026-12-03T16:54:28Z",
+        "language": "Kotlin"
+      },
+      "links": {
+        "live": null,
+        "homepage": null,
+        "docs": null
+      },
+      "media": {
+        "icon": null,
+        "screenshots": []
+      },
+      "releases": [
+        {
+          "version": "SanPayNoteapp",
+          "published_at": "2026-04-04T15:46:26Z",
+          "url": "https://github.com/A-Santhosh-Hub/Android_Application/releases/tag/SanPayNoteapp",
+          "prerelease": true
+        }
+      ],
+      "downloads": [
+        {
+          "platform": "android",
+          "label": "APK",
+          "url": "https://github.com/A-Santhosh-Hub/Android_Application/raw/main/SanBar/release/SanBar-v1.0.apk",
+          "type": "apk",
+          "size_bytes": 1686426,
+          "sha256": null,
+          "canonical": false,
+          "source": "repo-file",
+          "download_count": null,
+          "signature": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sandial",
+      "slug": "sandial",
+      "name": "San Dial",
+      "tagline": null,
+      "summary": "Lightweight phone dialer: dial pad, recents, contacts, favourites.",
+      "kind": "app",
+      "status": "review",
+      "featured": false,
+      "category": "Communication",
+      "tags": [],
+      "version": "7",
+      "platforms": [
+        "android"
+      ],
+      "repo": {
+        "name": "Android_Application",
+        "url": "https://github.com/A-Santhosh-Hub/Android_Application",
+        "stars": 16,
+        "pushed_at": "2026-12-03T16:54:28Z",
+        "language": "Kotlin"
+      },
+      "links": {
+        "live": null,
+        "homepage": null,
+        "docs": null
+      },
+      "media": {
+        "icon": null,
+        "screenshots": []
+      },
+      "releases": [
+        {
+          "version": "SanPayNoteapp",
+          "published_at": "2026-04-04T15:46:26Z",
+          "url": "https://github.com/A-Santhosh-Hub/Android_Application/releases/tag/SanPayNoteapp",
+          "prerelease": true
+        }
+      ],
+      "downloads": [
+        {
+          "platform": "android",
+          "label": "APK",
+          "url": "https://github.com/A-Santhosh-Hub/Android_Application/raw/main/San%20Dial/SanDial_v7.apk",
+          "type": "apk",
+          "size_bytes": 6518679,
+          "sha256": null,
+          "canonical": false,
+          "source": "repo-file",
+          "download_count": null,
+          "signature": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "san-file-manager",
+      "slug": "san-file-manager",
+      "name": "San File Manager (Java edition)",
+      "tagline": null,
+      "summary": "Earlier San File Manager build.",
+      "kind": "app",
+      "status": "review",
+      "featured": false,
+      "category": "Tools",
+      "tags": [],
+      "version": "1.x",
+      "platforms": [
+        "android"
+      ],
+      "repo": {
+        "name": "Android_Application",
+        "url": "https://github.com/A-Santhosh-Hub/Android_Application",
+        "stars": 16,
+        "pushed_at": "2026-12-03T16:54:28Z",
+        "language": "Kotlin"
+      },
+      "links": {
+        "live": null,
+        "homepage": null,
+        "docs": null
+      },
+      "media": {
+        "icon": null,
+        "screenshots": []
+      },
+      "releases": [
+        {
+          "version": "SanPayNoteapp",
+          "published_at": "2026-04-04T15:46:26Z",
+          "url": "https://github.com/A-Santhosh-Hub/Android_Application/releases/tag/SanPayNoteapp",
+          "prerelease": true
+        }
+      ],
+      "downloads": [
+        {
+          "platform": "android",
+          "label": "APK",
+          "url": "https://github.com/A-Santhosh-Hub/Android_Application/raw/main/San%20File%20Manager/San%20File%20Manager.apk",
+          "type": "apk",
+          "size_bytes": 18047559,
+          "sha256": null,
+          "canonical": false,
+          "source": "repo-file",
+          "download_count": null,
+          "signature": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "san-stock",
+      "slug": "san-stock",
+      "name": "San Stock",
+      "tagline": null,
+      "summary": "Stock tracking app.",
+      "kind": "app",
+      "status": "review",
+      "featured": false,
+      "category": "Finance",
+      "tags": [],
+      "version": "1.x",
+      "platforms": [
+        "android"
+      ],
+      "repo": {
+        "name": "Android_Application",
+        "url": "https://github.com/A-Santhosh-Hub/Android_Application",
+        "stars": 16,
+        "pushed_at": "2026-12-03T16:54:28Z",
+        "language": "Kotlin"
+      },
+      "links": {
+        "live": null,
+        "homepage": null,
+        "docs": null
+      },
+      "media": {
+        "icon": null,
+        "screenshots": []
+      },
+      "releases": [
+        {
+          "version": "SanPayNoteapp",
+          "published_at": "2026-04-04T15:46:26Z",
+          "url": "https://github.com/A-Santhosh-Hub/Android_Application/releases/tag/SanPayNoteapp",
+          "prerelease": true
+        }
+      ],
+      "downloads": [
+        {
+          "platform": "android",
+          "label": "APK",
+          "url": "https://github.com/A-Santhosh-Hub/Android_Application/raw/main/San%20Stock/San%20Stock.apk",
+          "type": "apk",
+          "size_bytes": 16302709,
+          "sha256": null,
+          "canonical": false,
+          "source": "repo-file",
+          "download_count": null,
+          "signature": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sanos",
+      "slug": "sanos",
+      "name": "SanOS",
+      "tagline": null,
+      "summary": "Browser-OS style desktop environment on Android.",
+      "kind": "app",
+      "status": "review",
+      "featured": false,
+      "category": "Tools",
+      "tags": [],
+      "version": "1.x",
+      "platforms": [
+        "android"
+      ],
+      "repo": {
+        "name": "Android_Application",
+        "url": "https://github.com/A-Santhosh-Hub/Android_Application",
+        "stars": 16,
+        "pushed_at": "2026-12-03T16:54:28Z",
+        "language": "Kotlin"
+      },
+      "links": {
+        "live": null,
+        "homepage": null,
+        "docs": null
+      },
+      "media": {
+        "icon": null,
+        "screenshots": []
+      },
+      "releases": [
+        {
+          "version": "SanPayNoteapp",
+          "published_at": "2026-04-04T15:46:26Z",
+          "url": "https://github.com/A-Santhosh-Hub/Android_Application/releases/tag/SanPayNoteapp",
+          "prerelease": true
+        }
+      ],
+      "downloads": [
+        {
+          "platform": "android",
+          "label": "APK",
+          "url": "https://github.com/A-Santhosh-Hub/Android_Application/raw/main/SanOS/SanOS.apk",
+          "type": "apk",
+          "size_bytes": 5816007,
+          "sha256": null,
+          "canonical": false,
+          "source": "repo-file",
+          "download_count": null,
+          "signature": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sancracker",
+      "slug": "sancracker",
+      "name": "SanCracker (Firecracker Order)",
+      "tagline": null,
+      "summary": "Firecracker order app.",
+      "kind": "app",
+      "status": "review",
+      "featured": false,
+      "category": "Shopping",
+      "tags": [],
+      "version": "1.x",
+      "platforms": [
+        "android"
+      ],
+      "repo": {
+        "name": "Android_Application",
+        "url": "https://github.com/A-Santhosh-Hub/Android_Application",
+        "stars": 16,
+        "pushed_at": "2026-12-03T16:54:28Z",
+        "language": "Kotlin"
+      },
+      "links": {
+        "live": null,
+        "homepage": null,
+        "docs": null
+      },
+      "media": {
+        "icon": null,
+        "screenshots": []
+      },
+      "releases": [
+        {
+          "version": "SanPayNoteapp",
+          "published_at": "2026-04-04T15:46:26Z",
+          "url": "https://github.com/A-Santhosh-Hub/Android_Application/releases/tag/SanPayNoteapp",
+          "prerelease": true
+        }
+      ],
+      "downloads": [
+        {
+          "platform": "android",
+          "label": "APK",
+          "url": "https://github.com/A-Santhosh-Hub/Android_Application/raw/main/Firecracker%20Order/SanCracker.apk",
+          "type": "apk",
+          "size_bytes": 4874186,
+          "sha256": null,
+          "canonical": false,
+          "source": "repo-file",
+          "download_count": null,
+          "signature": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "san-money",
+      "slug": "san-money",
+      "name": "San Money",
+      "tagline": null,
+      "summary": "Multiple-person money management / tracker.",
+      "kind": "app",
+      "status": "review",
+      "featured": false,
+      "category": "Finance",
+      "tags": [],
+      "version": "1.x",
+      "platforms": [
+        "android"
+      ],
+      "repo": {
+        "name": "Android_Application",
+        "url": "https://github.com/A-Santhosh-Hub/Android_Application",
+        "stars": 16,
+        "pushed_at": "2026-12-03T16:54:28Z",
+        "language": "Kotlin"
+      },
+      "links": {
+        "live": null,
+        "homepage": null,
+        "docs": null
+      },
+      "media": {
+        "icon": null,
+        "screenshots": []
+      },
+      "releases": [
+        {
+          "version": "SanPayNoteapp",
+          "published_at": "2026-04-04T15:46:26Z",
+          "url": "https://github.com/A-Santhosh-Hub/Android_Application/releases/tag/SanPayNoteapp",
+          "prerelease": true
+        }
+      ],
+      "downloads": [
+        {
+          "platform": "android",
+          "label": "APK",
+          "url": "https://github.com/A-Santhosh-Hub/Android_Application/raw/main/Multi%20Account%20Money%20Tracker/Money_v1.apk",
+          "type": "apk",
+          "size_bytes": 5869963,
+          "sha256": null,
+          "canonical": false,
+          "source": "repo-file",
+          "download_count": null,
+          "signature": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "musicaod",
+      "slug": "musicaod",
+      "name": "Music AOD",
+      "tagline": null,
+      "summary": "Music always-on-display widget (Full/Lite + source ZIP in repo).",
+      "kind": "app",
+      "status": "review",
+      "featured": false,
+      "category": "Tools",
+      "tags": [],
+      "version": "1.5",
+      "platforms": [
+        "android"
+      ],
+      "repo": {
+        "name": "Android_Application",
+        "url": "https://github.com/A-Santhosh-Hub/Android_Application",
+        "stars": 16,
+        "pushed_at": "2026-12-03T16:54:28Z",
+        "language": "Kotlin"
+      },
+      "links": {
+        "live": null,
+        "homepage": null,
+        "docs": null
+      },
+      "media": {
+        "icon": null,
+        "screenshots": []
+      },
+      "releases": [
+        {
+          "version": "SanPayNoteapp",
+          "published_at": "2026-04-04T15:46:26Z",
+          "url": "https://github.com/A-Santhosh-Hub/Android_Application/releases/tag/SanPayNoteapp",
+          "prerelease": true
+        }
+      ],
+      "downloads": [
+        {
+          "platform": "android",
+          "label": "APK",
+          "url": "https://github.com/A-Santhosh-Hub/Android_Application/raw/main/Music%20AOD/release/MusicAOD-1.5-Full.apk",
+          "type": "apk",
+          "size_bytes": 62012,
+          "sha256": null,
+          "canonical": false,
+          "source": "repo-file",
+          "download_count": null,
+          "signature": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "san-dream",
+      "slug": "san-dream",
+      "name": "DreamCue",
+      "tagline": null,
+      "summary": "DEBUG build - not store-ready.",
+      "kind": "app",
+      "status": "review",
+      "featured": false,
+      "category": "Lifestyle",
+      "tags": [],
+      "version": "debug",
+      "platforms": [
+        "android"
+      ],
+      "repo": {
+        "name": "Android-APP-s",
+        "url": "https://github.com/A-Santhosh-Hub/Android-APP-s",
+        "stars": 5,
+        "pushed_at": "2026-10-11T15:11:18Z",
+        "language": null
+      },
+      "links": {
+        "live": null,
+        "homepage": null,
+        "docs": null
+      },
+      "media": {
+        "icon": null,
+        "screenshots": []
+      },
+      "releases": [],
+      "downloads": [
+        {
+          "platform": "android",
+          "label": "APK",
+          "url": "https://github.com/A-Santhosh-Hub/Android-APP-s/raw/main/San%20Dream/DreamCue-debug.apk",
+          "type": "apk",
+          "size_bytes": 17686943,
+          "sha256": null,
+          "canonical": false,
+          "source": "repo-file",
+          "download_count": null,
+          "signature": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sanwake",
+      "slug": "sanwake",
+      "name": "Sanwake",
+      "tagline": null,
+      "summary": "Marked TESTING by author.",
+      "kind": "app",
+      "status": "review",
+      "featured": false,
+      "category": "Tools",
+      "tags": [],
+      "version": "testing",
+      "platforms": [
+        "android"
+      ],
+      "repo": {
+        "name": "Android-APP-s",
+        "url": "https://github.com/A-Santhosh-Hub/Android-APP-s",
+        "stars": 5,
+        "pushed_at": "2026-10-11T15:11:18Z",
+        "language": null
+      },
+      "links": {
+        "live": null,
+        "homepage": null,
+        "docs": null
+      },
+      "media": {
+        "icon": null,
+        "screenshots": []
+      },
+      "releases": [],
+      "downloads": [
+        {
+          "platform": "android",
+          "label": "APK",
+          "url": "https://github.com/A-Santhosh-Hub/Android-APP-s/raw/main/Sanwake/Sanwake.apk",
+          "type": "apk",
+          "size_bytes": 13450899,
+          "sha256": null,
+          "canonical": false,
+          "source": "repo-file",
+          "download_count": null,
+          "signature": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "smart-pay",
+      "slug": "smart-pay",
+      "name": "Smart Pay",
+      "tagline": null,
+      "summary": "Payments tracking app.",
+      "kind": "app",
+      "status": "review",
+      "featured": false,
+      "category": "Finance",
+      "tags": [],
+      "version": "1.x",
+      "platforms": [
+        "android"
+      ],
+      "repo": {
+        "name": "Android-APP-s",
+        "url": "https://github.com/A-Santhosh-Hub/Android-APP-s",
+        "stars": 5,
+        "pushed_at": "2026-10-11T15:11:18Z",
+        "language": null
+      },
+      "links": {
+        "live": null,
+        "homepage": null,
+        "docs": null
+      },
+      "media": {
+        "icon": null,
+        "screenshots": []
+      },
+      "releases": [],
+      "downloads": [
+        {
+          "platform": "android",
+          "label": "APK",
+          "url": "https://github.com/A-Santhosh-Hub/Android-APP-s/raw/main/Smart%20Pay/Smart%20Pay.apk",
+          "type": "apk",
+          "size_bytes": 14000001,
+          "sha256": null,
+          "canonical": false,
+          "source": "repo-file",
+          "download_count": null,
+          "signature": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "sanpay-note",
+      "slug": "sanpay-note",
+      "name": "SanPay Note",
+      "tagline": null,
+      "summary": "UPI/payment notes app.",
+      "kind": "app",
+      "status": "review",
+      "featured": false,
+      "category": "Finance",
+      "tags": [],
+      "version": "1.x",
+      "platforms": [
+        "android"
+      ],
+      "repo": {
+        "name": "Android-APP-s",
+        "url": "https://github.com/A-Santhosh-Hub/Android-APP-s",
+        "stars": 5,
+        "pushed_at": "2026-10-11T15:11:18Z",
+        "language": null
+      },
+      "links": {
+        "live": null,
+        "homepage": null,
+        "docs": null
+      },
+      "media": {
+        "icon": null,
+        "screenshots": []
+      },
+      "releases": [],
+      "downloads": [
+        {
+          "platform": "android",
+          "label": "APK",
+          "url": "https://github.com/A-Santhosh-Hub/Android-APP-s/raw/main/Smart%20Pay/SanPay%20Note.apk",
+          "type": "apk",
+          "size_bytes": 7564880,
+          "sha256": null,
+          "canonical": false,
+          "source": "repo-file",
+          "download_count": null,
+          "signature": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "text-to-all",
+      "slug": "text-to-all",
+      "name": "Text to All",
+      "tagline": null,
+      "summary": "Text-to-all-text Android app.",
+      "kind": "app",
+      "status": "review",
+      "featured": false,
+      "category": "Developer Tools",
+      "tags": [],
+      "version": "1.x",
+      "platforms": [
+        "android"
+      ],
+      "repo": {
+        "name": "Android-APP-s",
+        "url": "https://github.com/A-Santhosh-Hub/Android-APP-s",
+        "stars": 5,
+        "pushed_at": "2026-10-11T15:11:18Z",
+        "language": null
+      },
+      "links": {
+        "live": null,
+        "homepage": null,
+        "docs": null
+      },
+      "media": {
+        "icon": null,
+        "screenshots": []
+      },
+      "releases": [],
+      "downloads": [
+        {
+          "platform": "android",
+          "label": "APK",
+          "url": "https://github.com/A-Santhosh-Hub/Android-APP-s/raw/main/SanText/Text%20to%20All.apk",
+          "type": "apk",
+          "size_bytes": 14930617,
+          "sha256": null,
+          "canonical": false,
+          "source": "repo-file",
+          "download_count": null,
+          "signature": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "alp-cons",
+      "slug": "alp-cons",
+      "name": "ALP CONS (Astro Talk)",
+      "tagline": null,
+      "summary": "Astro-talk consultation app.",
+      "kind": "app",
+      "status": "review",
+      "featured": false,
+      "category": "Social / Business",
+      "tags": [],
+      "version": "1.x",
+      "platforms": [
+        "android"
+      ],
+      "repo": {
+        "name": "Android-APP-s",
+        "url": "https://github.com/A-Santhosh-Hub/Android-APP-s",
+        "stars": 5,
+        "pushed_at": "2026-10-11T15:11:18Z",
+        "language": null
+      },
+      "links": {
+        "live": null,
+        "homepage": null,
+        "docs": null
+      },
+      "media": {
+        "icon": null,
+        "screenshots": []
+      },
+      "releases": [],
+      "downloads": [
+        {
+          "platform": "android",
+          "label": "APK",
+          "url": "https://github.com/A-Santhosh-Hub/Android-APP-s/raw/main/ALP%20CONS/ALP%20CONS_v1.apk",
+          "type": "apk",
+          "size_bytes": 24619503,
+          "sha256": null,
+          "canonical": false,
+          "source": "repo-file",
+          "download_count": null,
+          "signature": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "santhosh-a",
+      "slug": "santhosh-a",
+      "name": "Santhosh A (portfolio app)",
+      "tagline": null,
+      "summary": "Personal portfolio app.",
+      "kind": "app",
+      "status": "review",
+      "featured": false,
+      "category": "Personal",
+      "tags": [],
+      "version": "1.x",
+      "platforms": [
+        "android"
+      ],
+      "repo": {
+        "name": "Android-APP-s",
+        "url": "https://github.com/A-Santhosh-Hub/Android-APP-s",
+        "stars": 5,
+        "pushed_at": "2026-10-11T15:11:18Z",
+        "language": null
+      },
+      "links": {
+        "live": null,
+        "homepage": null,
+        "docs": null
+      },
+      "media": {
+        "icon": null,
+        "screenshots": []
+      },
+      "releases": [],
+      "downloads": [
+        {
+          "platform": "android",
+          "label": "APK",
+          "url": "https://github.com/A-Santhosh-Hub/Android-APP-s/raw/main/Santhosh/Santhosh%20A.apk",
+          "type": "apk",
+          "size_bytes": 5825767,
+          "sha256": null,
+          "canonical": false,
+          "source": "repo-file",
+          "download_count": null,
+          "signature": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "video-downloader",
+      "slug": "video-downloader",
+      "name": "Video Downloader",
+      "tagline": null,
+      "summary": "Windows video downloader.",
+      "kind": "app",
+      "status": "review",
+      "featured": false,
+      "category": "Tools",
+      "tags": [],
+      "version": null,
+      "platforms": [
+        "windows"
+      ],
+      "repo": {
+        "name": "PYTHON",
+        "url": "https://github.com/A-Santhosh-Hub/PYTHON",
+        "stars": 15,
+        "pushed_at": "2026-11-30T15:33:28Z",
+        "language": "Python"
+      },
+      "links": {
+        "live": null,
+        "homepage": null,
+        "docs": null
+      },
+      "media": {
+        "icon": null,
+        "screenshots": []
+      },
+      "releases": [],
+      "downloads": [
+        {
+          "platform": "windows",
+          "label": "EXE",
+          "url": "https://github.com/A-Santhosh-Hub/PYTHON/raw/main/video_downloader/video_downloader.exe",
+          "type": "exe",
+          "size_bytes": 17038508,
+          "sha256": null,
+          "canonical": false,
+          "source": "repo-file",
+          "download_count": null,
+          "signature": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "screendimmer",
+      "slug": "screendimmer",
+      "name": "ScreenDimmer",
+      "tagline": null,
+      "summary": "Tiny screen dimmer for Windows.",
+      "kind": "app",
+      "status": "review",
+      "featured": false,
+      "category": "Tools",
+      "tags": [],
+      "version": null,
+      "platforms": [
+        "windows"
+      ],
+      "repo": {
+        "name": "PYTHON",
+        "url": "https://github.com/A-Santhosh-Hub/PYTHON",
+        "stars": 15,
+        "pushed_at": "2026-11-30T15:33:28Z",
+        "language": "Python"
+      },
+      "links": {
+        "live": null,
+        "homepage": null,
+        "docs": null
+      },
+      "media": {
+        "icon": null,
+        "screenshots": []
+      },
+      "releases": [],
+      "downloads": [
+        {
+          "platform": "windows",
+          "label": "EXE",
+          "url": "https://github.com/A-Santhosh-Hub/PYTHON/raw/main/ScreenDimmer/ScreenDimmer.exe",
+          "type": "exe",
+          "size_bytes": 18944,
+          "sha256": null,
+          "canonical": false,
+          "source": "repo-file",
+          "download_count": null,
+          "signature": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "mobile-keymapper",
+      "slug": "mobile-keymapper",
+      "name": "Mobile Key One KeyMapper",
+      "tagline": null,
+      "summary": "Play Android games on PC with keyboard and mouse via your real phone over USB (scrcpy-based, Python + PySide6).",
+      "kind": "source",
+      "status": "source",
+      "featured": false,
+      "category": "Games & Performance",
+      "tags": [
+        "self-hosted"
+      ],
+      "version": null,
+      "platforms": [
+        "source"
+      ],
+      "repo": {
+        "name": "mobile-key-one-keymapper",
+        "url": "https://github.com/A-Santhosh-Hub/mobile-key-one-keymapper",
+        "stars": 8,
+        "pushed_at": "2026-10-22T15:31:28Z",
+        "language": "Python"
+      },
+      "links": {
+        "live": null,
+        "homepage": "https://a-santhosh-hub.github.io/in/",
+        "docs": null
+      },
+      "media": {
+        "icon": null,
+        "screenshots": []
+      },
+      "releases": [],
+      "downloads": []
+    },
+    {
+      "id": "sanprint",
+      "slug": "sanprint",
+      "name": "SanPrint",
+      "tagline": null,
+      "summary": "Self-hosted print-shop ordering: QR upload, UPI payment, live print queue.",
+      "kind": "source",
+      "status": "source",
+      "featured": false,
+      "category": "Business",
+      "tags": [
+        "self-hosted"
+      ],
+      "version": null,
+      "platforms": [
+        "source"
+      ],
+      "repo": {
+        "name": "SanPrint",
+        "url": "https://github.com/A-Santhosh-Hub/SanPrint",
+        "stars": 5,
+        "pushed_at": "2026-11-29T15:09:01Z",
+        "language": "Python"
+      },
+      "links": {
+        "live": null,
+        "homepage": null,
+        "docs": null
+      },
+      "media": {
+        "icon": null,
+        "screenshots": []
+      },
+      "releases": [],
+      "downloads": []
+    },
+    {
+      "id": "sanflix",
+      "slug": "sanflix",
+      "name": "SANFLIX",
+      "tagline": null,
+      "summary": "Self-hosted Netflix-style media server: HLS, YouTube integration, WebRTC sharing.",
+      "kind": "source",
+      "status": "source",
+      "featured": false,
+      "category": "Media",
+      "tags": [
+        "self-hosted"
+      ],
+      "version": null,
+      "platforms": [
+        "source"
+      ],
+      "repo": {
+        "name": "sanflix-netflix-clone",
+        "url": "https://github.com/A-Santhosh-Hub/sanflix-netflix-clone",
+        "stars": 5,
+        "pushed_at": "2026-10-23T03:06:02Z",
+        "language": "JavaScript"
+      },
+      "links": {
+        "live": null,
+        "homepage": "https://a-santhosh-hub.github.io/in/",
+        "docs": null
+      },
+      "media": {
+        "icon": null,
+        "screenshots": []
+      },
+      "releases": [],
+      "downloads": []
+    },
+    {
+      "id": "sanwes-zoom",
+      "slug": "sanwes-zoom",
+      "name": "Sanwes Zoom Clone",
+      "tagline": null,
+      "summary": "Self-hosted Zoom alternative (WebRTC + LiveKit) with Game Hub.",
+      "kind": "source",
+      "status": "source",
+      "featured": false,
+      "category": "Communication",
+      "tags": [
+        "self-hosted"
+      ],
+      "version": null,
+      "platforms": [
+        "source"
+      ],
+      "repo": {
+        "name": "sanwes-zoom-clone",
+        "url": "https://github.com/A-Santhosh-Hub/sanwes-zoom-clone",
+        "stars": 5,
+        "pushed_at": "2026-12-11T07:55:38Z",
+        "language": "JavaScript"
+      },
+      "links": {
+        "live": null,
+        "homepage": null,
+        "docs": null
+      },
+      "media": {
+        "icon": null,
+        "screenshots": []
+      },
+      "releases": [],
+      "downloads": []
+    },
+    {
+      "id": "sanstudio-meet",
+      "slug": "sanstudio-meet",
+      "name": "SanStudio Meet",
+      "tagline": null,
+      "summary": "Zoom-like meeting web app with role-based access.",
+      "kind": "source",
+      "status": "source",
+      "featured": false,
+      "category": "Communication",
+      "tags": [
+        "self-hosted"
+      ],
+      "version": null,
+      "platforms": [
+        "source"
+      ],
+      "repo": {
+        "name": "SanStudio-Meet",
+        "url": "https://github.com/A-Santhosh-Hub/SanStudio-Meet",
+        "stars": 15,
+        "pushed_at": "2026-02-28T15:36:33Z",
+        "language": "JavaScript"
+      },
+      "links": {
+        "live": null,
+        "homepage": null,
+        "docs": null
+      },
+      "media": {
+        "icon": null,
+        "screenshots": []
+      },
+      "releases": [],
+      "downloads": []
+    },
+    {
+      "id": "swarm-livebuild",
+      "slug": "swarm-livebuild",
+      "name": "Swarm Rebuild LiveBuild",
+      "tagline": null,
+      "summary": "Adds an animated live-build intro to any HTML website.",
+      "kind": "source",
+      "status": "source",
+      "featured": false,
+      "category": "Developer Tools",
+      "tags": [
+        "self-hosted"
+      ],
+      "version": null,
+      "platforms": [
+        "source"
+      ],
+      "repo": {
+        "name": "SanStudio-Swarm-Rebuild-LiveBuild",
+        "url": "https://github.com/A-Santhosh-Hub/SanStudio-Swarm-Rebuild-LiveBuild",
+        "stars": 5,
+        "pushed_at": "2026-11-08T05:30:19Z",
+        "language": "JavaScript"
+      },
+      "links": {
+        "live": null,
+        "homepage": null,
+        "docs": null
+      },
+      "media": {
+        "icon": null,
+        "screenshots": []
+      },
+      "releases": [],
+      "downloads": []
+    },
+    {
+      "id": "zip-utility-tool",
+      "slug": "zip-utility-tool",
+      "name": "ZIP Utility Tool",
+      "tagline": "Open in your browser",
+      "summary": "ZIP Utility Tool — a SanStudio web app. Runs in the browser, no install.",
+      "kind": "web",
+      "status": "published",
+      "featured": false,
+      "category": "Web Apps",
+      "tags": [
+        "web"
+      ],
+      "version": null,
+      "platforms": [
+        "web"
+      ],
+      "repo": {
+        "name": "WEB_APPLICATION-S",
+        "url": "https://github.com/A-Santhosh-Hub/WEB_APPLICATION-S",
+        "stars": 0,
+        "pushed_at": "2026-12-11T16:54:26Z",
+        "language": "HTML"
+      },
+      "links": {
+        "live": "https://santhosh2025.neocities.org/ZIP%20Utility%20Tool/"
+      },
+      "media": {
+        "icon": null,
+        "screenshots": []
+      },
+      "releases": [],
+      "downloads": [
+        {
+          "platform": "web",
+          "label": "Download .html",
+          "url": "https://raw.githubusercontent.com/A-Santhosh-Hub/WEB_APPLICATION-S/main/ZIP%20Utility%20Tool/ZIP%20Utility%20Tool.html",
+          "type": "html",
+          "size_bytes": 1363,
+          "sha256": null,
+          "canonical": true,
+          "source": "raw-html",
+          "download_count": null
+        }
+      ]
+    },
+    {
+      "id": "movie-ticket-booking",
+      "slug": "movie-ticket-booking",
+      "name": "Movie Ticket Booking",
+      "tagline": "Open in your browser",
+      "summary": "Movie Ticket Booking — a SanStudio web app. Runs in the browser, no install.",
+      "kind": "web",
+      "status": "published",
+      "featured": false,
+      "category": "Web Apps",
+      "tags": [
+        "web"
+      ],
+      "version": null,
+      "platforms": [
+        "web"
+      ],
+      "repo": {
+        "name": "WEB_APPLICATION-S",
+        "url": "https://github.com/A-Santhosh-Hub/WEB_APPLICATION-S",
+        "stars": 0,
+        "pushed_at": "2026-12-11T16:54:26Z",
+        "language": "HTML"
+      },
+      "links": {
+        "live": "https://santhosh2025.neocities.org/Movie%20Ticket%20Booking/Movie"
+      },
+      "media": {
+        "icon": null,
+        "screenshots": []
+      },
+      "releases": [],
+      "downloads": [
+        {
+          "platform": "web",
+          "label": "Download .html",
+          "url": "https://raw.githubusercontent.com/A-Santhosh-Hub/WEB_APPLICATION-S/main/Movie%20Ticket%20Booking/Movie.html",
+          "type": "html",
+          "size_bytes": 10098,
+          "sha256": null,
+          "canonical": true,
+          "source": "raw-html",
+          "download_count": null
+        }
+      ]
+    },
+    {
+      "id": "online-examination-portal",
+      "slug": "online-examination-portal",
+      "name": "Online Examination Portal",
+      "tagline": "Open in your browser",
+      "summary": "Online Examination Portal — a SanStudio web app. Runs in the browser, no install.",
+      "kind": "web",
+      "status": "published",
+      "featured": false,
+      "category": "Web Apps",
+      "tags": [
+        "web"
+      ],
+      "version": null,
+      "platforms": [
+        "web"
+      ],
+      "repo": {
+        "name": "WEB_APPLICATION-S",
+        "url": "https://github.com/A-Santhosh-Hub/WEB_APPLICATION-S",
+        "stars": 0,
+        "pushed_at": "2026-12-11T16:54:26Z",
+        "language": "HTML"
+      },
+      "links": {
+        "live": "https://santhosh2025.neocities.org/Online%20Examination%20Portal/"
+      },
+      "media": {
+        "icon": null,
+        "screenshots": []
+      },
+      "releases": [],
+      "downloads": [
+        {
+          "platform": "web",
+          "label": "Download .html",
+          "url": "https://raw.githubusercontent.com/A-Santhosh-Hub/WEB_APPLICATION-S/main/Online%20Examination%20Portal/OExamination%20Portal/Online%20Examination%20Portal.html",
+          "type": "html",
+          "size_bytes": 406,
+          "sha256": null,
+          "canonical": true,
+          "source": "raw-html",
+          "download_count": null
+        }
+      ]
+    },
+    {
+      "id": "inventory-management-system",
+      "slug": "inventory-management-system",
+      "name": "Inventory Management System",
+      "tagline": "Open in your browser",
+      "summary": "Inventory Management System — a SanStudio web app. Runs in the browser, no install.",
+      "kind": "web",
+      "status": "published",
+      "featured": false,
+      "category": "Web Apps",
+      "tags": [
+        "web"
+      ],
+      "version": null,
+      "platforms": [
+        "web"
+      ],
+      "repo": {
+        "name": "WEB_APPLICATION-S",
+        "url": "https://github.com/A-Santhosh-Hub/WEB_APPLICATION-S",
+        "stars": 0,
+        "pushed_at": "2026-12-11T16:54:26Z",
+        "language": "HTML"
+      },
+      "links": {
+        "live": "https://santhosh2025.neocities.org/Inventory%20Management%20System/Index"
+      },
+      "media": {
+        "icon": null,
+        "screenshots": []
+      },
+      "releases": [],
+      "downloads": [
+        {
+          "platform": "web",
+          "label": "Download .html",
+          "url": "https://raw.githubusercontent.com/A-Santhosh-Hub/WEB_APPLICATION-S/main/Inventory%20Management%20System/index.html",
+          "type": "html",
+          "size_bytes": 1537,
+          "sha256": null,
+          "canonical": true,
+          "source": "raw-html",
+          "download_count": null
+        }
+      ]
+    },
+    {
+      "id": "currency-converter",
+      "slug": "currency-converter",
+      "name": "Currency Converter",
+      "tagline": "Open in your browser",
+      "summary": "Currency Converter — a SanStudio web app. Runs in the browser, no install.",
+      "kind": "web",
+      "status": "published",
+      "featured": false,
+      "category": "Web Apps",
+      "tags": [
+        "web"
+      ],
+      "version": null,
+      "platforms": [
+        "web"
+      ],
+      "repo": {
+        "name": "WEB_APPLICATION-S",
+        "url": "https://github.com/A-Santhosh-Hub/WEB_APPLICATION-S",
+        "stars": 0,
+        "pushed_at": "2026-12-11T16:54:26Z",
+        "language": "HTML"
+      },
+      "links": {
+        "live": "https://santhosh2025.neocities.org/Currency%20Converter/"
+      },
+      "media": {
+        "icon": null,
+        "screenshots": []
+      },
+      "releases": [],
+      "downloads": [
+        {
+          "platform": "web",
+          "label": "Download .html",
+          "url": "https://raw.githubusercontent.com/A-Santhosh-Hub/WEB_APPLICATION-S/main/Currency%20Converter/index.html",
+          "type": "html",
+          "size_bytes": 1102,
+          "sha256": null,
+          "canonical": true,
+          "source": "raw-html",
+          "download_count": null
+        }
+      ]
+    },
+    {
+      "id": "number-guessing-game",
+      "slug": "number-guessing-game",
+      "name": "Number Guessing Game",
+      "tagline": "Open in your browser",
+      "summary": "Number Guessing Game — a SanStudio web app. Runs in the browser, no install.",
+      "kind": "web",
+      "status": "published",
+      "featured": false,
+      "category": "Web Apps",
+      "tags": [
+        "web"
+      ],
+      "version": null,
+      "platforms": [
+        "web"
+      ],
+      "repo": {
+        "name": "WEB_APPLICATION-S",
+        "url": "https://github.com/A-Santhosh-Hub/WEB_APPLICATION-S",
+        "stars": 0,
+        "pushed_at": "2026-12-11T16:54:26Z",
+        "language": "HTML"
+      },
+      "links": {
+        "live": "https://santhosh2025.neocities.org/Number%20Guessing%20Game/"
+      },
+      "media": {
+        "icon": null,
+        "screenshots": []
+      },
+      "releases": [],
+      "downloads": [
+        {
+          "platform": "web",
+          "label": "Download .html",
+          "url": "https://raw.githubusercontent.com/A-Santhosh-Hub/WEB_APPLICATION-S/main/Number%20Guessing%20Game/Number%20Guessing%20Game.html",
+          "type": "html",
+          "size_bytes": 1223,
+          "sha256": null,
+          "canonical": true,
+          "source": "raw-html",
+          "download_count": null
+        }
+      ]
+    },
+    {
+      "id": "online-resume-builder",
+      "slug": "online-resume-builder",
+      "name": "Online Resume Builder",
+      "tagline": "Open in your browser",
+      "summary": "Online Resume Builder — a SanStudio web app. Runs in the browser, no install.",
+      "kind": "web",
+      "status": "published",
+      "featured": false,
+      "category": "Web Apps",
+      "tags": [
+        "web"
+      ],
+      "version": null,
+      "platforms": [
+        "web"
+      ],
+      "repo": {
+        "name": "WEB_APPLICATION-S",
+        "url": "https://github.com/A-Santhosh-Hub/WEB_APPLICATION-S",
+        "stars": 0,
+        "pushed_at": "2026-12-11T16:54:26Z",
+        "language": "HTML"
+      },
+      "links": {
+        "live": "https://santhosh2025.neocities.org/Online%20Resume%20Builder/"
+      },
+      "media": {
+        "icon": null,
+        "screenshots": []
+      },
+      "releases": [],
+      "downloads": [
+        {
+          "platform": "web",
+          "label": "Download .html",
+          "url": "https://raw.githubusercontent.com/A-Santhosh-Hub/HTML/main/Online%20Resume%20Builder/index.html",
+          "type": "html",
+          "size_bytes": 2235,
+          "sha256": null,
+          "canonical": true,
+          "source": "raw-html",
+          "download_count": null
+        }
+      ]
+    },
+    {
+      "id": "browser-os",
+      "slug": "browser-os",
+      "name": "Browser OS",
+      "tagline": "Open in your browser",
+      "summary": "Browser OS — a SanStudio web app. Runs in the browser, no install.",
+      "kind": "web",
+      "status": "published",
+      "featured": false,
+      "category": "Web Apps",
+      "tags": [
+        "web"
+      ],
+      "version": null,
+      "platforms": [
+        "web"
+      ],
+      "repo": {
+        "name": "WEB_APPLICATION-S",
+        "url": "https://github.com/A-Santhosh-Hub/WEB_APPLICATION-S",
+        "stars": 0,
+        "pushed_at": "2026-12-11T16:54:26Z",
+        "language": "HTML"
+      },
+      "links": {
+        "live": "https://santhosh2024.neocities.org/OS/"
+      },
+      "media": {
+        "icon": null,
+        "screenshots": []
+      },
+      "releases": [],
+      "downloads": []
+    },
+    {
+      "id": "sanstudio-player",
+      "slug": "sanstudio-player",
+      "name": "SanStudio Player",
+      "tagline": "Open in your browser",
+      "summary": "SanStudio Player — a SanStudio web app. Runs in the browser, no install.",
+      "kind": "web",
+      "status": "published",
+      "featured": false,
+      "category": "Web Apps",
+      "tags": [
+        "web"
+      ],
+      "version": null,
+      "platforms": [
+        "web"
+      ],
+      "repo": {
+        "name": "WEB_APPLICATION-S",
+        "url": "https://github.com/A-Santhosh-Hub/WEB_APPLICATION-S",
+        "stars": 0,
+        "pushed_at": "2026-12-11T16:54:26Z",
+        "language": "HTML"
+      },
+      "links": {
+        "live": "https://santhosh2024.neocities.org/SanStudio%20Player/"
+      },
+      "media": {
+        "icon": null,
+        "screenshots": []
+      },
+      "releases": [],
+      "downloads": [
+        {
+          "platform": "web",
+          "label": "Download .html",
+          "url": "https://raw.githubusercontent.com/A-Santhosh-Hub/WEB_APPLICATION-S/main/SanStudio%20Player/indes.html",
+          "type": "html",
+          "size_bytes": 5478,
+          "sha256": null,
+          "canonical": true,
+          "source": "raw-html",
+          "download_count": null
+        }
+      ]
+    },
+    {
+      "id": "sanstudio-image-toolkit",
+      "slug": "sanstudio-image-toolkit",
+      "name": "SanStudio Image Toolkit",
+      "tagline": "Open in your browser",
+      "summary": "SanStudio Image Toolkit — a SanStudio web app. Runs in the browser, no install.",
+      "kind": "web",
+      "status": "published",
+      "featured": false,
+      "category": "Web Apps",
+      "tags": [
+        "web"
+      ],
+      "version": null,
+      "platforms": [
+        "web"
+      ],
+      "repo": {
+        "name": "WEB_APPLICATION-S",
+        "url": "https://github.com/A-Santhosh-Hub/WEB_APPLICATION-S",
+        "stars": 0,
+        "pushed_at": "2026-12-11T16:54:26Z",
+        "language": "HTML"
+      },
+      "links": {
+        "live": "https://a-santhosh-hub.github.io/in/Project/SanStudioToolkit/in"
+      },
+      "media": {
+        "icon": null,
+        "screenshots": []
+      },
+      "releases": [],
+      "downloads": []
+    },
+    {
+      "id": "san-x-vs-code-on-online-text-editer-tool",
+      "slug": "san-x-vs-code-on-online-text-editer-tool",
+      "name": "San X Vs code on online text editer tool",
+      "tagline": "Open in your browser",
+      "summary": "San X Vs code on online text editer tool — a SanStudio web app. Runs in the browser, no install.",
+      "kind": "web",
+      "status": "published",
+      "featured": false,
+      "category": "Web Apps",
+      "tags": [
+        "web"
+      ],
+      "version": null,
+      "platforms": [
+        "web"
+      ],
+      "repo": {
+        "name": "WEB_APPLICATION-S",
+        "url": "https://github.com/A-Santhosh-Hub/WEB_APPLICATION-S",
+        "stars": 0,
+        "pushed_at": "2026-12-11T16:54:26Z",
+        "language": "HTML"
+      },
+      "links": {
+        "live": "https://a-santhosh-hub.github.io/in/Project/SanCode.html"
+      },
+      "media": {
+        "icon": null,
+        "screenshots": []
+      },
+      "releases": [],
+      "downloads": []
+    },
+    {
+      "id": "sanvideohub",
+      "slug": "sanvideohub",
+      "name": "SanVideoHub",
+      "tagline": "Open in your browser",
+      "summary": "SanVideoHub — a SanStudio web app. Runs in the browser, no install.",
+      "kind": "web",
+      "status": "published",
+      "featured": false,
+      "category": "Web Apps",
+      "tags": [
+        "web"
+      ],
+      "version": null,
+      "platforms": [
+        "web"
+      ],
+      "repo": {
+        "name": "WEB_APPLICATION-S",
+        "url": "https://github.com/A-Santhosh-Hub/WEB_APPLICATION-S",
+        "stars": 0,
+        "pushed_at": "2026-12-11T16:54:26Z",
+        "language": "HTML"
+      },
+      "links": {
+        "live": "https://a-santhosh-hub.github.io/in/Project/SanVideoHub/in.html"
+      },
+      "media": {
+        "icon": null,
+        "screenshots": []
+      },
+      "releases": [],
+      "downloads": [
+        {
+          "platform": "web",
+          "label": "Download .html",
+          "url": "https://raw.githubusercontent.com/A-Santhosh-Hub/WEB_APPLICATION-S/main/SanVideoHub/in.html",
+          "type": "html",
+          "size_bytes": 130244,
+          "sha256": null,
+          "canonical": true,
+          "source": "raw-html",
+          "download_count": null
+        }
+      ]
+    },
+    {
+      "id": "sanmap",
+      "slug": "sanmap",
+      "name": "SanMap",
+      "tagline": "Open in your browser",
+      "summary": "SanMap — a SanStudio web app. Runs in the browser, no install.",
+      "kind": "web",
+      "status": "published",
+      "featured": false,
+      "category": "Web Apps",
+      "tags": [
+        "web"
+      ],
+      "version": null,
+      "platforms": [
+        "web"
+      ],
+      "repo": {
+        "name": "WEB_APPLICATION-S",
+        "url": "https://github.com/A-Santhosh-Hub/WEB_APPLICATION-S",
+        "stars": 0,
+        "pushed_at": "2026-12-11T16:54:26Z",
+        "language": "HTML"
+      },
+      "links": {
+        "live": "https://a-santhosh-hub.github.io/in/Project/SanMap/in"
+      },
+      "media": {
+        "icon": null,
+        "screenshots": []
+      },
+      "releases": [],
+      "downloads": [
+        {
+          "platform": "web",
+          "label": "Download .html",
+          "url": "https://raw.githubusercontent.com/A-Santhosh-Hub/in/main/Project/SanMap/in.html",
+          "type": "html",
+          "size_bytes": 55621,
+          "sha256": null,
+          "canonical": true,
+          "source": "raw-html",
+          "download_count": null
+        }
+      ]
+    },
+    {
+      "id": "sankeep-notes",
+      "slug": "sankeep-notes",
+      "name": "SanKeep Notes",
+      "tagline": "Open in your browser",
+      "summary": "SanKeep Notes — a SanStudio web app. Runs in the browser, no install.",
+      "kind": "web",
+      "status": "published",
+      "featured": false,
+      "category": "Web Apps",
+      "tags": [
+        "web"
+      ],
+      "version": null,
+      "platforms": [
+        "web"
+      ],
+      "repo": {
+        "name": "WEB_APPLICATION-S",
+        "url": "https://github.com/A-Santhosh-Hub/WEB_APPLICATION-S",
+        "stars": 0,
+        "pushed_at": "2026-12-11T16:54:26Z",
+        "language": "HTML"
+      },
+      "links": {
+        "live": "https://a-santhosh-hub.github.io/in/Project/SanKeep/in.html"
+      },
+      "media": {
+        "icon": null,
+        "screenshots": []
+      },
+      "releases": [],
+      "downloads": []
+    },
+    {
+      "id": "smart-daily-life-dashboard",
+      "slug": "smart-daily-life-dashboard",
+      "name": "Smart Daily Life Dashboard",
+      "tagline": "Open in your browser",
+      "summary": "Smart Daily Life Dashboard — a SanStudio web app. Runs in the browser, no install.",
+      "kind": "web",
+      "status": "published",
+      "featured": false,
+      "category": "Web Apps",
+      "tags": [
+        "web"
+      ],
+      "version": null,
+      "platforms": [
+        "web"
+      ],
+      "repo": {
+        "name": "WEB_APPLICATION-S",
+        "url": "https://github.com/A-Santhosh-Hub/WEB_APPLICATION-S",
+        "stars": 0,
+        "pushed_at": "2026-12-11T16:54:26Z",
+        "language": "HTML"
+      },
+      "links": {
+        "live": "https://a-santhosh-hub.github.io/WEB_APPLICATION-S/LifeOS/in"
+      },
+      "media": {
+        "icon": null,
+        "screenshots": []
+      },
+      "releases": [],
+      "downloads": [
+        {
+          "platform": "web",
+          "label": "Download .html",
+          "url": "https://raw.githubusercontent.com/A-Santhosh-Hub/WEB_APPLICATION-S/main/Smart%20Daily%20Life%20Dashboard/in.html",
+          "type": "html",
+          "size_bytes": 50508,
+          "sha256": null,
+          "canonical": true,
+          "source": "raw-html",
+          "download_count": null
+        }
+      ]
+    },
+    {
+      "id": "sanvibe",
+      "slug": "sanvibe",
+      "name": "SanVibe",
+      "tagline": "Open in your browser",
+      "summary": "SanVibe — a SanStudio web app. Runs in the browser, no install.",
+      "kind": "web",
+      "status": "published",
+      "featured": false,
+      "category": "Web Apps",
+      "tags": [
+        "web"
+      ],
+      "version": null,
+      "platforms": [
+        "web"
+      ],
+      "repo": {
+        "name": "WEB_APPLICATION-S",
+        "url": "https://github.com/A-Santhosh-Hub/WEB_APPLICATION-S",
+        "stars": 0,
+        "pushed_at": "2026-12-11T16:54:26Z",
+        "language": "HTML"
+      },
+      "links": {
+        "live": "https://a-santhosh-hub.github.io/WEB_APPLICATION-S/SanVibe/test.html"
+      },
+      "media": {
+        "icon": null,
+        "screenshots": []
+      },
+      "releases": [],
+      "downloads": [
+        {
+          "platform": "web",
+          "label": "Download .html",
+          "url": "https://raw.githubusercontent.com/A-Santhosh-Hub/WEB_APPLICATION-S/main/SanVibe/in.html",
+          "type": "html",
+          "size_bytes": 48893,
+          "sha256": null,
+          "canonical": true,
+          "source": "raw-html",
+          "download_count": null
+        }
+      ]
+    },
+    {
+      "id": "sanshop",
+      "slug": "sanshop",
+      "name": "SanShop",
+      "tagline": "Open in your browser",
+      "summary": "SanShop — a SanStudio web app. Runs in the browser, no install.",
+      "kind": "web",
+      "status": "published",
+      "featured": false,
+      "category": "Web Apps",
+      "tags": [
+        "web"
+      ],
+      "version": null,
+      "platforms": [
+        "web"
+      ],
+      "repo": {
+        "name": "WEB_APPLICATION-S",
+        "url": "https://github.com/A-Santhosh-Hub/WEB_APPLICATION-S",
+        "stars": 0,
+        "pushed_at": "2026-12-11T16:54:26Z",
+        "language": "HTML"
+      },
+      "links": {
+        "live": "https://a-santhosh-hub.github.io/HTML/SanShop/"
+      },
+      "media": {
+        "icon": null,
+        "screenshots": []
+      },
+      "releases": [],
+      "downloads": [
+        {
+          "platform": "web",
+          "label": "Download .html",
+          "url": "https://raw.githubusercontent.com/A-Santhosh-Hub/HTML/main/SanShop/index.html",
+          "type": "html",
+          "size_bytes": 75378,
+          "sha256": null,
+          "canonical": true,
+          "source": "raw-html",
+          "download_count": null
+        }
+      ]
+    },
+    {
+      "id": "displaycheck",
+      "slug": "displaycheck",
+      "name": "DisplayCheck",
+      "tagline": "Open in your browser",
+      "summary": "DisplayCheck — a SanStudio web app. Runs in the browser, no install.",
+      "kind": "web",
+      "status": "published",
+      "featured": false,
+      "category": "Web Apps",
+      "tags": [
+        "web"
+      ],
+      "version": null,
+      "platforms": [
+        "web"
+      ],
+      "repo": {
+        "name": "WEB_APPLICATION-S",
+        "url": "https://github.com/A-Santhosh-Hub/WEB_APPLICATION-S",
+        "stars": 0,
+        "pushed_at": "2026-12-11T16:54:26Z",
+        "language": "HTML"
+      },
+      "links": {
+        "live": "https://a-santhosh-hub.github.io/WEB_APPLICATION-S/Mobile%20&%20PC/in.html"
+      },
+      "media": {
+        "icon": null,
+        "screenshots": []
+      },
+      "releases": [],
+      "downloads": [
+        {
+          "platform": "web",
+          "label": "Download .html",
+          "url": "https://raw.githubusercontent.com/A-Santhosh-Hub/HTML/main/DisplayCheck/in.html",
+          "type": "html",
+          "size_bytes": 55973,
+          "sha256": null,
+          "canonical": true,
+          "source": "raw-html",
+          "download_count": null
+        }
+      ]
+    },
+    {
+      "id": "sanpay-note-v1-6-0",
+      "slug": "sanpay-note-v1-6-0",
+      "name": "SanPay Note v1.6.0",
+      "tagline": "Open in your browser",
+      "summary": "SanPay Note v1.6.0 — a SanStudio web app. Runs in the browser, no install.",
+      "kind": "web",
+      "status": "published",
+      "featured": false,
+      "category": "Web Apps",
+      "tags": [
+        "web"
+      ],
+      "version": null,
+      "platforms": [
+        "web"
+      ],
+      "repo": {
+        "name": "WEB_APPLICATION-S",
+        "url": "https://github.com/A-Santhosh-Hub/WEB_APPLICATION-S",
+        "stars": 0,
+        "pushed_at": "2026-12-11T16:54:26Z",
+        "language": "HTML"
+      },
+      "links": {
+        "live": "https://a-santhosh-hub.github.io/WEB_APPLICATION-S/SanPayNote/"
+      },
+      "media": {
+        "icon": null,
+        "screenshots": []
+      },
+      "releases": [],
+      "downloads": []
+    },
+    {
+      "id": "sancode-x-vsrea",
+      "slug": "sancode-x-vsrea",
+      "name": "SanCode X VSrea",
+      "tagline": "Open in your browser",
+      "summary": "SanCode X VSrea — a SanStudio web app. Runs in the browser, no install.",
+      "kind": "web",
+      "status": "published",
+      "featured": false,
+      "category": "Web Apps",
+      "tags": [
+        "web"
+      ],
+      "version": null,
+      "platforms": [
+        "web"
+      ],
+      "repo": {
+        "name": "WEB_APPLICATION-S",
+        "url": "https://github.com/A-Santhosh-Hub/WEB_APPLICATION-S",
+        "stars": 0,
+        "pushed_at": "2026-12-11T16:54:26Z",
+        "language": "HTML"
+      },
+      "links": {
+        "live": "https://a-santhosh-hub.github.io/WEB_APPLICATION-S/SanXVScode/VSrea.html"
+      },
+      "media": {
+        "icon": null,
+        "screenshots": []
+      },
+      "releases": [],
+      "downloads": []
+    },
+    {
+      "id": "album-template-html",
+      "slug": "album-template-html",
+      "name": "Album Template HTML",
+      "tagline": "Open in your browser",
+      "summary": "Album Template HTML — a SanStudio web app. Runs in the browser, no install.",
+      "kind": "web",
+      "status": "published",
+      "featured": false,
+      "category": "Web Apps",
+      "tags": [
+        "web"
+      ],
+      "version": null,
+      "platforms": [
+        "web"
+      ],
+      "repo": {
+        "name": "WEB_APPLICATION-S",
+        "url": "https://github.com/A-Santhosh-Hub/WEB_APPLICATION-S",
+        "stars": 0,
+        "pushed_at": "2026-12-11T16:54:26Z",
+        "language": "HTML"
+      },
+      "links": {
+        "live": "https://a-santhosh-hub.github.io/WEB_APPLICATION-S/Album/"
+      },
+      "media": {
+        "icon": null,
+        "screenshots": []
+      },
+      "releases": [],
+      "downloads": []
+    },
+    {
+      "id": "readme-viewer",
+      "slug": "readme-viewer",
+      "name": "ReadMe viewer",
+      "tagline": "Open in your browser",
+      "summary": "ReadMe viewer — a SanStudio web app. Runs in the browser, no install.",
+      "kind": "web",
+      "status": "published",
+      "featured": false,
+      "category": "Web Apps",
+      "tags": [
+        "web"
+      ],
+      "version": null,
+      "platforms": [
+        "web"
+      ],
+      "repo": {
+        "name": "WEB_APPLICATION-S",
+        "url": "https://github.com/A-Santhosh-Hub/WEB_APPLICATION-S",
+        "stars": 0,
+        "pushed_at": "2026-12-11T16:54:26Z",
+        "language": "HTML"
+      },
+      "links": {
+        "live": "https://a-santhosh-hub.github.io/WEB_APPLICATION-S/readme-viewer/"
+      },
+      "media": {
+        "icon": null,
+        "screenshots": []
+      },
+      "releases": [],
+      "downloads": [
+        {
+          "platform": "web",
+          "label": "Download .html",
+          "url": "https://raw.githubusercontent.com/A-Santhosh-Hub/WEB_APPLICATION-S/main/readme-viewer/index.html",
+          "type": "html",
+          "size_bytes": 63242,
+          "sha256": null,
+          "canonical": true,
+          "source": "raw-html",
+          "download_count": null
+        }
+      ]
+    },
+    {
+      "id": "textwriter",
+      "slug": "textwriter",
+      "name": "TextWriter",
+      "tagline": "Open in your browser",
+      "summary": "TextWriter — a SanStudio web app. Runs in the browser, no install.",
+      "kind": "web",
+      "status": "published",
+      "featured": false,
+      "category": "Web Apps",
+      "tags": [
+        "web"
+      ],
+      "version": null,
+      "platforms": [
+        "web"
+      ],
+      "repo": {
+        "name": "WEB_PROJECT",
+        "url": "https://github.com/A-Santhosh-Hub/WEB_PROJECT",
+        "stars": 0,
+        "pushed_at": "2026-07-03T15:53:25Z",
+        "language": "HTML"
+      },
+      "links": {
+        "live": "https://santhosh2024.neocities.org/HTML/in"
+      },
+      "media": {
+        "icon": null,
+        "screenshots": []
+      },
+      "releases": [],
+      "downloads": []
+    },
+    {
+      "id": "2025-online-medical-shop",
+      "slug": "2025-online-medical-shop",
+      "name": "2025 Online Medical Shop",
+      "tagline": "Open in your browser",
+      "summary": "2025 Online Medical Shop — a SanStudio web app. Runs in the browser, no install.",
+      "kind": "web",
+      "status": "published",
+      "featured": false,
+      "category": "Web Apps",
+      "tags": [
+        "web"
+      ],
+      "version": null,
+      "platforms": [
+        "web"
+      ],
+      "repo": {
+        "name": "WEB_PROJECT",
+        "url": "https://github.com/A-Santhosh-Hub/WEB_PROJECT",
+        "stars": 0,
+        "pushed_at": "2026-07-03T15:53:25Z",
+        "language": "HTML"
+      },
+      "links": {
+        "live": "https://santhosh2025.neocities.org/Online%20Medical%20Shop/in"
+      },
+      "media": {
+        "icon": null,
+        "screenshots": []
+      },
+      "releases": [],
+      "downloads": [
+        {
+          "platform": "web",
+          "label": "Download .html",
+          "url": "https://raw.githubusercontent.com/A-Santhosh-Hub/WEB_PROJECT/main/Medico%20-%202025%20Online%20Medical%20Shop/in.html",
+          "type": "html",
+          "size_bytes": 40632,
+          "sha256": null,
+          "canonical": true,
+          "source": "raw-html",
+          "download_count": null
+        }
+      ]
+    },
+    {
+      "id": "loan-emi-interest-planner",
+      "slug": "loan-emi-interest-planner",
+      "name": "Loan EMI & Interest Planner",
+      "tagline": "Open in your browser",
+      "summary": "Loan EMI & Interest Planner — a SanStudio web app. Runs in the browser, no install.",
+      "kind": "web",
+      "status": "published",
+      "featured": false,
+      "category": "Web Apps",
+      "tags": [
+        "web"
+      ],
+      "version": null,
+      "platforms": [
+        "web"
+      ],
+      "repo": {
+        "name": "WEB_PROJECT",
+        "url": "https://github.com/A-Santhosh-Hub/WEB_PROJECT",
+        "stars": 0,
+        "pushed_at": "2026-07-03T15:53:25Z",
+        "language": "HTML"
+      },
+      "links": {
+        "live": "https://santhosh2025.neocities.org/EMI%20Tool/in"
+      },
+      "media": {
+        "icon": null,
+        "screenshots": []
+      },
+      "releases": [],
+      "downloads": [
+        {
+          "platform": "web",
+          "label": "Download .html",
+          "url": "https://raw.githubusercontent.com/A-Santhosh-Hub/WEB_PROJECT/main/Loan%20EMI%20%26%20Interest%20Planner%20%E2%80%93%20Advanced%20Financial%20Estimator%20Tool/in.html",
+          "type": "html",
+          "size_bytes": 32269,
+          "sha256": null,
+          "canonical": true,
+          "source": "raw-html",
+          "download_count": null
+        }
+      ]
+    },
+    {
+      "id": "insta",
+      "slug": "insta",
+      "name": "Insta",
+      "tagline": "Open in your browser",
+      "summary": "Insta — a SanStudio web app. Runs in the browser, no install.",
+      "kind": "web",
+      "status": "published",
+      "featured": false,
+      "category": "Web Apps",
+      "tags": [
+        "web"
+      ],
+      "version": null,
+      "platforms": [
+        "web"
+      ],
+      "repo": {
+        "name": "WEB_PROJECT",
+        "url": "https://github.com/A-Santhosh-Hub/WEB_PROJECT",
+        "stars": 0,
+        "pushed_at": "2026-07-03T15:53:25Z",
+        "language": "HTML"
+      },
+      "links": {
+        "live": "https://santhosh2025.neocities.org/Insta/in"
+      },
+      "media": {
+        "icon": null,
+        "screenshots": []
+      },
+      "releases": [],
+      "downloads": [
+        {
+          "platform": "web",
+          "label": "Download .html",
+          "url": "https://raw.githubusercontent.com/A-Santhosh-Hub/WEB_PROJECT/main/Insta/in.html",
+          "type": "html",
+          "size_bytes": 44611,
+          "sha256": null,
+          "canonical": true,
+          "source": "raw-html",
+          "download_count": null
+        }
+      ]
+    },
+    {
+      "id": "firecracker-fresh-store",
+      "slug": "firecracker-fresh-store",
+      "name": "FireCracker & Fresh Store",
+      "tagline": "Open in your browser",
+      "summary": "FireCracker & Fresh Store — a SanStudio web app. Runs in the browser, no install.",
+      "kind": "web",
+      "status": "published",
+      "featured": false,
+      "category": "Web Apps",
+      "tags": [
+        "web"
+      ],
+      "version": null,
+      "platforms": [
+        "web"
+      ],
+      "repo": {
+        "name": "WEB_PROJECT",
+        "url": "https://github.com/A-Santhosh-Hub/WEB_PROJECT",
+        "stars": 0,
+        "pushed_at": "2026-07-03T15:53:25Z",
+        "language": "HTML"
+      },
+      "links": {
+        "live": "https://santhosh2024.neocities.org/FireCracker%20&%20Fresh%20Store/"
+      },
+      "media": {
+        "icon": null,
+        "screenshots": []
+      },
+      "releases": [],
+      "downloads": [
+        {
+          "platform": "web",
+          "label": "Download .html",
+          "url": "https://raw.githubusercontent.com/A-Santhosh-Hub/WEB_PROJECT/main/FireCracker%20%26%20Fresh%20Store/in.html",
+          "type": "html",
+          "size_bytes": 9303,
+          "sha256": null,
+          "canonical": true,
+          "source": "raw-html",
+          "download_count": null
+        }
+      ]
+    },
+    {
+      "id": "bikeserv",
+      "slug": "bikeserv",
+      "name": "BikeServ",
+      "tagline": "Open in your browser",
+      "summary": "BikeServ — a SanStudio web app. Runs in the browser, no install.",
+      "kind": "web",
+      "status": "published",
+      "featured": false,
+      "category": "Web Apps",
+      "tags": [
+        "web"
+      ],
+      "version": null,
+      "platforms": [
+        "web"
+      ],
+      "repo": {
+        "name": "WEB_PROJECT",
+        "url": "https://github.com/A-Santhosh-Hub/WEB_PROJECT",
+        "stars": 0,
+        "pushed_at": "2026-07-03T15:53:25Z",
+        "language": "HTML"
+      },
+      "links": {
+        "live": "https://santhosh2024.neocities.org/Bike/"
+      },
+      "media": {
+        "icon": null,
+        "screenshots": []
+      },
+      "releases": [],
+      "downloads": [
+        {
+          "platform": "web",
+          "label": "Download .html",
+          "url": "https://raw.githubusercontent.com/A-Santhosh-Hub/WEB_PROJECT/main/BikeServ/in.html",
+          "type": "html",
+          "size_bytes": 17005,
+          "sha256": null,
+          "canonical": true,
+          "source": "raw-html",
+          "download_count": null
+        }
+      ]
+    },
+    {
+      "id": "shared-wallet-manager",
+      "slug": "shared-wallet-manager",
+      "name": "Shared Wallet Manager",
+      "tagline": "Open in your browser",
+      "summary": "Shared Wallet Manager — a SanStudio web app. Runs in the browser, no install.",
+      "kind": "web",
+      "status": "published",
+      "featured": false,
+      "category": "Web Apps",
+      "tags": [
+        "web"
+      ],
+      "version": null,
+      "platforms": [
+        "web"
+      ],
+      "repo": {
+        "name": "WEB_PROJECT",
+        "url": "https://github.com/A-Santhosh-Hub/WEB_PROJECT",
+        "stars": 0,
+        "pushed_at": "2026-07-03T15:53:25Z",
+        "language": "HTML"
+      },
+      "links": {
+        "live": "https://sanstudio2026.neocities.org/Money"
+      },
+      "media": {
+        "icon": null,
+        "screenshots": []
+      },
+      "releases": [],
+      "downloads": [
+        {
+          "platform": "web",
+          "label": "Download .html",
+          "url": "https://raw.githubusercontent.com/A-Santhosh-Hub/HTML/main/Shared%20Wallet%20Manager/in.html",
+          "type": "html",
+          "size_bytes": 92891,
+          "sha256": null,
+          "canonical": true,
+          "source": "raw-html",
+          "download_count": null
+        }
+      ]
+    },
+    {
+      "id": "sourceviewer",
+      "slug": "sourceviewer",
+      "name": "SourceViewer",
+      "tagline": "Open in your browser",
+      "summary": "SourceViewer — a SanStudio web app. Runs in the browser, no install.",
+      "kind": "web",
+      "status": "published",
+      "featured": false,
+      "category": "Web Apps",
+      "tags": [
+        "web"
+      ],
+      "version": null,
+      "platforms": [
+        "web"
+      ],
+      "repo": {
+        "name": "HTML",
+        "url": "https://github.com/A-Santhosh-Hub/HTML",
+        "stars": 0,
+        "pushed_at": "2026-12-12T13:57:07Z",
+        "language": "HTML"
+      },
+      "links": {
+        "live": "https://sanstudio2026.neocities.org/code"
+      },
+      "media": {
+        "icon": null,
+        "screenshots": []
+      },
+      "releases": [],
+      "downloads": [
+        {
+          "platform": "web",
+          "label": "Download .html",
+          "url": "https://raw.githubusercontent.com/A-Santhosh-Hub/HTML/main/SourceViewer%20-%20Mobile%20Web%20Inspector/in.html",
+          "type": "html",
+          "size_bytes": 22732,
+          "sha256": null,
+          "canonical": true,
+          "source": "raw-html",
+          "download_count": null
+        }
+      ]
+    },
+    {
+      "id": "html-code-splitter",
+      "slug": "html-code-splitter",
+      "name": "HTML Code Splitter",
+      "tagline": "Open in your browser",
+      "summary": "HTML Code Splitter — a SanStudio web app. Runs in the browser, no install.",
+      "kind": "web",
+      "status": "published",
+      "featured": false,
+      "category": "Web Apps",
+      "tags": [
+        "web"
+      ],
+      "version": null,
+      "platforms": [
+        "web"
+      ],
+      "repo": {
+        "name": "HTML",
+        "url": "https://github.com/A-Santhosh-Hub/HTML",
+        "stars": 0,
+        "pushed_at": "2026-12-12T13:57:07Z",
+        "language": "HTML"
+      },
+      "links": {
+        "live": "https://santhosh2024.neocities.org/HTML%20Splitter/in"
+      },
+      "media": {
+        "icon": null,
+        "screenshots": []
+      },
+      "releases": [],
+      "downloads": [
+        {
+          "platform": "web",
+          "label": "Download .html",
+          "url": "https://raw.githubusercontent.com/A-Santhosh-Hub/HTML/main/HTML%20Code%20Splitter/in.html",
+          "type": "html",
+          "size_bytes": 18773,
+          "sha256": null,
+          "canonical": true,
+          "source": "raw-html",
+          "download_count": null
+        }
+      ]
+    },
+    {
+      "id": "download-youtube-thumbnails-in-hd",
+      "slug": "download-youtube-thumbnails-in-hd",
+      "name": "Download YouTube Thumbnails in HD",
+      "tagline": "Open in your browser",
+      "summary": "Download YouTube Thumbnails in HD — a SanStudio web app. Runs in the browser, no install.",
+      "kind": "web",
+      "status": "published",
+      "featured": false,
+      "category": "Web Apps",
+      "tags": [
+        "web"
+      ],
+      "version": null,
+      "platforms": [
+        "web"
+      ],
+      "repo": {
+        "name": "HTML",
+        "url": "https://github.com/A-Santhosh-Hub/HTML",
+        "stars": 0,
+        "pushed_at": "2026-12-12T13:57:07Z",
+        "language": "HTML"
+      },
+      "links": {
+        "live": "https://a-santhosh-hub.github.io/HTML/YouTube%20Thumbnail%20Downloader/"
+      },
+      "media": {
+        "icon": null,
+        "screenshots": []
+      },
+      "releases": [],
+      "downloads": []
+    },
+    {
+      "id": "full-stack-developer-roadmap",
+      "slug": "full-stack-developer-roadmap",
+      "name": "Full Stack Developer Roadmap",
+      "tagline": "Open in your browser",
+      "summary": "Full Stack Developer Roadmap — a SanStudio web app. Runs in the browser, no install.",
+      "kind": "web",
+      "status": "published",
+      "featured": false,
+      "category": "Web Apps",
+      "tags": [
+        "web"
+      ],
+      "version": null,
+      "platforms": [
+        "web"
+      ],
+      "repo": {
+        "name": "HTML",
+        "url": "https://github.com/A-Santhosh-Hub/HTML",
+        "stars": 0,
+        "pushed_at": "2026-12-12T13:57:07Z",
+        "language": "HTML"
+      },
+      "links": {
+        "live": "https://a-santhosh-hub.github.io/Full-Stack/Full%20Stack%20Rodemap/"
+      },
+      "media": {
+        "icon": null,
+        "screenshots": []
+      },
+      "releases": [],
+      "downloads": []
+    },
+    {
+      "id": "sancode",
+      "slug": "sancode",
+      "name": "SanCode",
+      "tagline": "Open in your browser",
+      "summary": "SanCode — a SanStudio web app. Runs in the browser, no install.",
+      "kind": "web",
+      "status": "published",
+      "featured": false,
+      "category": "Web Apps",
+      "tags": [
+        "web"
+      ],
+      "version": null,
+      "platforms": [
+        "web"
+      ],
+      "repo": {
+        "name": "HTML",
+        "url": "https://github.com/A-Santhosh-Hub/HTML",
+        "stars": 0,
+        "pushed_at": "2026-12-12T13:57:07Z",
+        "language": "HTML"
+      },
+      "links": {
+        "live": "https://a-santhosh-hub.github.io/HTML/SanCode/"
+      },
+      "media": {
+        "icon": null,
+        "screenshots": []
+      },
+      "releases": [],
+      "downloads": [
+        {
+          "platform": "web",
+          "label": "Download .html",
+          "url": "https://raw.githubusercontent.com/A-Santhosh-Hub/HTML/main/SanCode/AI.html",
+          "type": "html",
+          "size_bytes": 565559,
+          "sha256": null,
+          "canonical": true,
+          "source": "raw-html",
+          "download_count": null
+        }
+      ]
+    }
+  ]
+}

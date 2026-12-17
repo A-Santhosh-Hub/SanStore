@@ -1,0 +1,72 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://a-santhosh-hub.github.io/SanStore/schema/catalog.schema.json",
+  "title": "SanStore catalog",
+  "type": "object",
+  "required": ["schema_version", "generated_at", "totals", "categories", "apps"],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": { "const": 1 },
+    "generated_at": { "type": "string", "format": "date-time" },
+    "totals": {
+      "type": "object",
+      "required": ["apps", "published", "downloads", "by_platform"],
+      "properties": {
+        "apps": { "type": "integer" }, "published": { "type": "integer" },
+        "downloads": { "type": "integer", "description": "Sum of GitHub download_count at build time" },
+        "by_platform": { "type": "object", "additionalProperties": { "type": "integer" } }
+      }
+    },
+    "categories": { "type": "array", "items": { "type": "string" } },
+    "apps": { "type": "array", "items": { "$ref": "#/$defs/app" } }
+  },
+  "$defs": {
+    "app": {
+      "type": "object",
+      "required": ["id", "slug", "name", "kind", "status", "featured", "category", "summary", "platforms", "repo", "downloads"],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+        "slug": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+        "name": { "type": "string" },
+        "tagline": { "type": ["string", "null"] },
+        "summary": { "type": "string" },
+        "kind": { "enum": ["app", "web", "tool", "source"] },
+        "status": { "enum": ["published", "review", "source", "hidden"], "description": "Site shows only 'published' by default" },
+        "featured": { "type": "boolean" },
+        "category": { "type": "string" },
+        "tags": { "type": "array", "items": { "type": "string" } },
+        "version": { "type": ["string", "null"] },
+        "platforms": { "type": "array", "items": { "enum": ["android", "windows", "web", "source"] } },
+        "repo": {
+          "type": "object", "required": ["name", "url"],
+          "properties": { "name": { "type": "string" }, "url": { "type": "string" }, "stars": { "type": "integer" }, "pushed_at": { "type": ["string", "null"] }, "language": { "type": ["string", "null"] } }
+        },
+        "links": { "type": "object", "properties": { "live": { "type": ["string", "null"] }, "homepage": { "type": ["string", "null"] }, "docs": { "type": ["string", "null"] } } },
+        "media": { "type": "object", "properties": { "icon": { "type": ["string", "null"] }, "screenshots": { "type": "array", "items": { "type": "string" } } } },
+        "releases": {
+          "type": "array",
+          "items": { "type": "object", "required": ["version", "published_at", "url"], "properties": { "version": { "type": "string" }, "published_at": { "type": "string" }, "url": { "type": "string" }, "prerelease": { "type": "boolean" } } }
+        },
+        "downloads": { "type": "array", "items": { "$ref": "#/$defs/download" } }
+      }
+    },
+    "download": {
+      "type": "object",
+      "required": ["platform", "label", "url", "type", "canonical", "source"],
+      "additionalProperties": false,
+      "properties": {
+        "platform": { "enum": ["android", "windows", "web", "source"] },
+        "label": { "type": "string" },
+        "url": { "type": "string" },
+        "type": { "enum": ["apk", "exe", "zip", "html", "pdf", "doc"] },
+        "size_bytes": { "type": ["integer", "null"] },
+        "sha256": { "type": ["string", "null"], "pattern": "^[a-f0-9]{64}$" },
+        "canonical": { "type": "boolean" },
+        "source": { "enum": ["github-release", "repo-file", "raw-html"] },
+        "download_count": { "type": ["integer", "null"] },
+        "signature": { "enum": ["signed", "unsigned", "unknown"], "description": "Code-signing state. unknown = not checked yet. SHA-256 proves integrity, not publisher authenticity." }
+      }
+    }
+  }
+}

@@ -1,0 +1,15 @@
+# Dependencies
+node_modules/
+
+# Next.js build / export
+.next/
+out/
+next-env.d.ts
+
+# Local OS / IDE / MCP artifacts (never publish)
+.DS_Store
+Thumbs.db
+mitm_mcp_traffic.db
+repowise-analysis/
+store-reference-analysis/
+*.log

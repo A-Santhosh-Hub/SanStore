@@ -1,0 +1,318 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-geist-sans), system-ui, -apple-system, sans-serif;
+  --font-mono: var(--font-geist-mono), "JetBrains Mono", monospace;
+  --font-serif: var(--font-lora), Georgia, serif;
+
+  --color-bg: var(--color-bg-root);
+  --color-surface: var(--color-bg-surface);
+  --color-surface-alt: var(--color-bg-elevated);
+  --color-bg-inset: var(--color-bg-inset);
+  --color-text-primary: var(--color-text-primary);
+  --color-text-secondary: var(--color-text-secondary);
+  --color-text-tertiary: var(--color-text-tertiary);
+  --color-border-subtle: var(--color-border-default);
+  --color-border-strong: var(--color-border-hover);
+  --color-accent: var(--color-accent-primary);
+  --color-accent-fill: var(--color-accent-fill);
+  --color-accent-secondary: var(--color-accent-secondary);
+}
+
+/* ==========================================================================
+   Surface 1 (Default): Warm Parchment Light — App Detail & Explorer
+   ========================================================================== */
+:root {
+  color-scheme: light;
+  --color-bg-root: #fbf6f1;
+  --color-bg-surface: #ffffff;
+  --color-bg-elevated: #f7f4f1;
+  --color-bg-overlay: #ffffff;
+  --color-bg-inset: #f0ebe6;
+  --color-bg-selected: #241b2c0f;
+  --color-bg-selected-hover: #241b2c17;
+
+  --color-border-default: #58436c1f;
+  --color-border-hover: #58436c38;
+  --color-border-active: #b06b12e6;
+
+  --color-text-primary: #241b2c;
+  --color-text-secondary: #5e5360;
+  --color-text-tertiary: #74676f;
+  --color-text-inverse: #ffffff;
+
+  --color-accent-primary: #a16215;
+  --color-accent-fill: #f59520;
+  --color-accent-fill-hover: #e0850f;
+  --color-accent-muted: #f5952014;
+  --color-accent-secondary: #58436c;
+
+  --color-success: #1d8155;
+  --color-warning: #856700;
+  --color-error: #b23a2e;
+  --color-info: #3f6ea5;
+
+  --shadow-sm: 0 1px 2px #241b2c0f;
+  --shadow-md: 0 2px 8px #241b2c14, 0 1px 2px #241b2c0f;
+  --shadow-lg: 0 8px 24px #241b2c1a, 0 2px 6px #241b2c0f;
+
+  --iso-page: var(--color-bg-inset);
+  --iso-grid: color-mix(in srgb, var(--color-text-tertiary) 18%, var(--iso-page));
+  --iso-line: color-mix(in srgb, var(--color-text-primary) 28%, var(--iso-page));
+  --iso-top: color-mix(in srgb, #ffffff 65%, var(--iso-page));
+  --iso-left: color-mix(in srgb, var(--color-text-tertiary) 10%, var(--iso-page));
+  --iso-right: color-mix(in srgb, var(--color-text-tertiary) 20%, var(--iso-page));
+}
+
+/* ==========================================================================
+   Surface 2: Neutral Obsidian Dark — Toggled Workspace Dark Mode
+   ========================================================================== */
+.dark {
+  color-scheme: dark;
+  --color-bg-root: #0e0e0f;
+  --color-bg-surface: #141416;
+  --color-bg-elevated: #191a1c;
+  --color-bg-overlay: #1f1f23;
+  --color-bg-inset: #0a0a0b;
+  --color-bg-selected: #ffffff0f;
+  --color-bg-selected-hover: #ffffff17;
+
+  --color-border-default: #ffffff14;
+  --color-border-hover: #ffffff29;
+  --color-border-active: #f595208c;
+
+  --color-text-primary: #f2f2f3;
+  --color-text-secondary: #b4b4b9;
+  --color-text-tertiary: #87878d;
+  --color-text-inverse: #0e0e0f;
+
+  --color-accent-primary: #f59520;
+  --color-accent-fill: #f59520;
+  --color-accent-fill-hover: #f7a94d;
+  --color-accent-muted: #f5952029;
+  --color-accent-secondary: #a98fc4;
+
+  --color-success: #34d399;
+  --color-warning: #e8b339;
+  --color-error: #e06a5a;
+  --color-info: #7da7d9;
+
+  --shadow-sm: 0 1px 2px #0006;
+  --shadow-md: 0 2px 8px #00000073, inset 0 0 0 1px #ffffff0d;
+  --shadow-lg: 0 8px 24px #00000080, inset 0 0 0 1px #ffffff0f;
+
+  --iso-page: var(--color-bg-root);
+  --iso-grid: color-mix(in srgb, var(--color-text-tertiary) 15%, var(--iso-page));
+  --iso-line: color-mix(in srgb, var(--color-text-tertiary) 36%, var(--iso-page));
+  --iso-top: color-mix(in srgb, var(--color-text-tertiary) 21%, var(--iso-page));
+  --iso-left: color-mix(in srgb, var(--color-text-tertiary) 10%, var(--iso-page));
+  --iso-right: color-mix(in srgb, var(--color-text-tertiary) 4%, var(--iso-page));
+}
+
+/* ==========================================================================
+   Surface 3: Marketing Night — Obsidian-Plum Showcase
+   ========================================================================== */
+.marketing-night {
+  color-scheme: dark;
+  --color-bg-root: #0f0c13;
+  --color-bg-surface: #15111a;
+  --color-bg-elevated: #1b1621;
+  --color-bg-overlay: #221c29;
+  --color-bg-inset: #0b090e;
+  --color-bg-selected: #ffffff0f;
+  --color-bg-selected-hover: #ffffff17;
+
+  --color-border-default: #ece2f814;
+  --color-border-hover: #ece2f829;
+  --color-border-active: #f595208c;
+
+  --color-text-primary: #f4f0f7;
+  --color-text-secondary: #bdb4c6;
+  --color-text-tertiary: #a39aad;
+  --color-text-inverse: #0f0c13;
+
+  --color-accent-primary: #f59520;
+  --color-accent-fill: #f59520;
+  --color-accent-fill-hover: #f7a94d;
+  --color-accent-muted: #f5952029;
+  --color-accent-secondary: #a98fc4;
+
+  --color-success: #34d399;
+  --color-warning: #e8b339;
+  --color-error: #e06a5a;
+  --color-info: #7da7d9;
+
+  --iso-page: var(--color-bg-root);
+  --iso-grid: color-mix(in srgb, var(--color-text-tertiary) 15%, var(--iso-page));
+  --iso-line: color-mix(in srgb, var(--color-text-tertiary) 36%, var(--iso-page));
+  --iso-top: color-mix(in srgb, var(--color-text-tertiary) 21%, var(--iso-page));
+  --iso-left: color-mix(in srgb, var(--color-text-tertiary) 10%, var(--iso-page));
+  --iso-right: color-mix(in srgb, var(--color-text-tertiary) 4%, var(--iso-page));
+}
+
+body {
+  background-color: var(--color-bg-root);
+  color: var(--color-text-primary);
+  font-family: var(--font-sans);
+  font-size: 15px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+::selection {
+  background-color: #f5952042;
+}
+
+/* Signature Typography Helpers */
+.san-gradient-text {
+  background: linear-gradient(
+    100deg,
+    var(--color-text-primary) 10%,
+    var(--color-accent-secondary) 75%,
+    var(--color-accent-fill) 115%
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.san-eyebrow {
+  font-family: var(--font-mono);
+  font-size: 11.5px;
+  line-height: 1.4;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-text-tertiary);
+}
+
+/* Aurora & Grain Layers */
+@keyframes auroraDriftA {
+  0% { transform: translate3d(0, 0, 0) scale(1); }
+  100% { transform: translate3d(-6%, 5%, 0) scale(1.08); }
+}
+
+@keyframes auroraDriftB {
+  0% { transform: translate3d(0, 0, 0) scale(1.04); }
+  100% { transform: translate3d(7%, 4%, 0) scale(0.96); }
+}
+
+@keyframes snowFall {
+  0% { transform: translate3d(0, -3vh, 0); }
+  100% { transform: translate3d(var(--drift, 24px), 103vh, 0); }
+}
+
+@keyframes marqueeSlide {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+.san-aurora-plum {
+  background: radial-gradient(
+    closest-side,
+    color-mix(in srgb, var(--color-accent-secondary) 28%, transparent) 0%,
+    color-mix(in srgb, var(--color-accent-secondary) 10%, transparent) 48%,
+    transparent 100%
+  );
+  animation: auroraDriftA 38s ease-in-out infinite alternate;
+}
+
+.san-aurora-amber {
+  background: radial-gradient(
+    closest-side,
+    color-mix(in srgb, var(--color-accent-fill) 16%, transparent) 0%,
+    color-mix(in srgb, var(--color-accent-fill) 5%, transparent) 52%,
+    transparent 100%
+  );
+  animation: auroraDriftB 46s ease-in-out infinite alternate;
+}
+
+.san-grain {
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='180' height='180'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='1.1' numOctaves='3' stitchTiles='stitch'/><feColorMatrix type='saturate' values='0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
+  opacity: 0.055;
+}
+
+.san-snow-dot {
+  position: absolute;
+  top: 0;
+  border-radius: 9999px;
+  background: var(--color-text-primary);
+  animation: snowFall linear infinite;
+  will-change: transform;
+}
+
+.san-marquee-viewport {
+  overflow: hidden;
+  mask-image: linear-gradient(90deg, transparent, black 8%, black 92%, transparent);
+}
+
+.san-marquee-track {
+  display: flex;
+  width: max-content;
+  animation: marqueeSlide 60s linear infinite;
+}
+
+.san-marquee-viewport:hover .san-marquee-track {
+  animation-play-state: paused;
+}
+
+.san-featured-card-border {
+  border-color: transparent;
+  background:
+    linear-gradient(
+      color-mix(in oklab, var(--color-bg-surface) 82%, var(--color-bg-root)),
+      color-mix(in oklab, var(--color-bg-surface) 82%, var(--color-bg-root))
+    ) padding-box,
+    linear-gradient(
+      155deg,
+      color-mix(in oklab, var(--color-accent-secondary) 75%, transparent) 0%,
+      var(--color-border-default) 45%,
+      var(--color-border-default) 70%,
+      color-mix(in oklab, var(--color-accent-fill) 55%, transparent) 100%
+    ) border-box;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .san-aurora-plum,
+  .san-aurora-amber,
+  .san-snow-dot,
+  .san-marquee-track {
+    animation: none;
+  }
+}
+
+/* Original San Studio CSS Textures (zero external bitmap dependencies) */
+.san-bento-frame {
+  background-color: #cbd9f6;
+  background-image:
+    radial-gradient(rgba(36, 27, 44, 0.22) 1px, transparent 1px),
+    radial-gradient(rgba(88, 67, 108, 0.16) 1px, transparent 1px),
+    linear-gradient(125deg, #c6dcf9 0%, #cfc6ef 52%, #e2cde9 100%);
+  background-size: 6px 6px, 6px 6px, 100% 100%;
+  background-position: 0 0, 3px 3px, 0 0;
+}
+
+.san-paper-dossier {
+  background-color: #fcf8f2;
+  background-image:
+    repeating-linear-gradient(
+      to bottom,
+      transparent 0,
+      transparent 27px,
+      rgba(88, 67, 108, 0.09) 27px,
+      rgba(88, 67, 108, 0.09) 28px
+    ),
+    radial-gradient(120% 80% at 100% 0%, rgba(245, 149, 32, 0.08), transparent 65%);
+}
+
+.dark .san-paper-dossier {
+  background-color: #211b2a;
+  background-image:
+    repeating-linear-gradient(
+      to bottom,
+      transparent 0,
+      transparent 27px,
+      rgba(236, 226, 248, 0.07) 27px,
+      rgba(236, 226, 248, 0.07) 28px
+    ),
+    radial-gradient(120% 80% at 100% 0%, rgba(169, 143, 196, 0.14), transparent 65%);
+}
