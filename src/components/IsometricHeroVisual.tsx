@@ -95,11 +95,11 @@ export function IsometricHeroVisual({
 
           {/* Center Isometric Hub: SanStore Catalog */}
           <g transform="translate(400, 160)">
-            <polygon points="0,-54 78,-14 0,26 -78,-14" fill="#221c29" stroke="#a98fc4" strokeWidth="1.5" />
-            <polygon points="-78,-14 0,26 0,58 -78,18" fill="#18131e" stroke="#ece2f833" strokeWidth="1.2" />
-            <polygon points="78,-14 0,26 0,58 78,18" fill="#120e17" stroke="#ece2f833" strokeWidth="1.2" />
+            <polygon points="0,-54 78,-14 0,26 -78,-14" fill="var(--iso-top)" stroke="var(--color-accent-secondary)" strokeWidth="1.5" />
+            <polygon points="-78,-14 0,26 0,58 -78,18" fill="var(--iso-left)" stroke="var(--iso-line)" strokeWidth="1.2" />
+            <polygon points="78,-14 0,26 0,58 78,18" fill="var(--iso-right)" stroke="var(--iso-line)" strokeWidth="1.2" />
             <polygon points="0,-38 38,-18 0,2 -38,-18" fill="#f59520" fillOpacity="0.22" stroke="#f59520" strokeWidth="1.3" />
-            <text y="-64" textAnchor="middle" fill="#f4f0f7" fontSize="13" fontWeight="600" fontFamily="var(--font-sans)">
+            <text y="-64" textAnchor="middle" fill="var(--color-text-primary)" fontSize="13" fontWeight="600" fontFamily="var(--font-sans)">
               SanStore Index ({publishedCount} published)
             </text>
           </g>
@@ -121,13 +121,13 @@ export function IsometricHeroVisual({
               >
                 <polygon
                   points="0,-24 38,-5 0,14 -38,-5"
-                  fill={isSel ? node.color : "#221c29"}
+                  fill={isSel ? node.color : "var(--iso-top)"}
                   fillOpacity={isSel ? 0.28 : 1}
-                  stroke={isSel ? node.color : "#ece2f855"}
+                  stroke={isSel ? node.color : "var(--iso-line)"}
                   strokeWidth={isSel ? 1.8 : 1.2}
                 />
-                <polygon points="-38,-5 0,14 0,32 -38,13" fill="#17131d" stroke="#ece2f82e" strokeWidth="1" />
-                <polygon points="38,-5 0,14 0,32 38,13" fill="#120e17" stroke="#ece2f82e" strokeWidth="1" />
+                <polygon points="-38,-5 0,14 0,32 -38,13" fill="var(--iso-left)" stroke="var(--iso-line)" strokeWidth="1" />
+                <polygon points="38,-5 0,14 0,32 38,13" fill="var(--iso-right)" stroke="var(--iso-line)" strokeWidth="1" />
               </g>
             );
           })}

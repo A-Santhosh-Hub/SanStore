@@ -45,7 +45,7 @@ export default function AboutPage() {
         <div className="mt-8 flex flex-wrap gap-3">
           <Link
             href="/explore/"
-            className="inline-flex h-10 items-center rounded-full bg-[#f4f0f7] px-6 text-sm font-semibold text-[#0f0c13]"
+            className="inline-flex h-10 items-center rounded-full bg-[var(--color-text-primary)] px-6 text-sm font-semibold text-[var(--color-text-inverse)]"
           >
             Browse SanStore
           </Link>

@@ -150,6 +150,47 @@
   --iso-right: color-mix(in srgb, var(--color-text-tertiary) 4%, var(--iso-page));
 }
 
+/* ==========================================================================
+   Surface 4: Marketing Light (White Theme) — Clean White + Plum Ink
+   ========================================================================== */
+.marketing-light {
+  color-scheme: light;
+  --color-bg-root: #ffffff;
+  --color-bg-surface: #f8f6fb;
+  --color-bg-elevated: #f2eef7;
+  --color-bg-overlay: #ffffff;
+  --color-bg-inset: #f4f1f8;
+  --color-bg-selected: #241b2c0d;
+  --color-bg-selected-hover: #241b2c17;
+
+  --color-border-default: #58436c24;
+  --color-border-hover: #58436c42;
+  --color-border-active: #b06b12e6;
+
+  --color-text-primary: #1c1524;
+  --color-text-secondary: #53495c;
+  --color-text-tertiary: #6e6378;
+  --color-text-inverse: #ffffff;
+
+  --color-accent-primary: #b5660c;
+  --color-accent-fill: #f59520;
+  --color-accent-fill-hover: #e0850f;
+  --color-accent-muted: #f5952018;
+  --color-accent-secondary: #6d4fc4;
+
+  --color-success: #157a4f;
+  --color-warning: #856700;
+  --color-error: #b23a2e;
+  --color-info: #2e5f99;
+
+  --iso-page: #f4f1f8;
+  --iso-grid: rgba(88, 67, 108, 0.14);
+  --iso-line: rgba(36, 27, 44, 0.34);
+  --iso-top: #ffffff;
+  --iso-left: #ebe6f2;
+  --iso-right: #dfd8ea;
+}
+
 body {
   background-color: var(--color-bg-root);
   color: var(--color-text-primary);
@@ -174,6 +215,15 @@ body {
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
+}
+
+.marketing-light .san-aurora-plum,
+.marketing-light .san-aurora-amber {
+  opacity: 0.55;
+}
+
+.marketing-light .san-snow-dot {
+  background: var(--color-accent-secondary);
 }
 
 .san-eyebrow {

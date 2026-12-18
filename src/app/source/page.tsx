@@ -62,7 +62,7 @@ export default function SourcePage() {
                 href="https://github.com/A-Santhosh-Hub?tab=repositories"
                 target="_blank"
                 rel="noreferrer"
-                className="inline-flex items-center gap-2 rounded-full bg-[#f4f0f7] px-5 py-2 text-xs font-semibold text-[#0f0c13]"
+                className="inline-flex items-center gap-2 rounded-full bg-[var(--color-text-primary)] px-5 py-2 text-xs font-semibold text-[var(--color-text-inverse)]"
               >
                 <GitHubIcon className="h-3.5 w-3.5" />
                 <span>Open GitHub Repositories</span>

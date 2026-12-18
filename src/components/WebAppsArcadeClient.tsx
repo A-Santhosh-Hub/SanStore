@@ -100,7 +100,7 @@ export function WebAppsArcadeClient({ apps }: { apps: App[] }) {
                     href={liveUrl}
                     target="_blank"
                     rel="noreferrer"
-                    className="inline-flex items-center gap-1.5 rounded-lg bg-[#f4f0f7] px-3 py-1.5 text-xs font-semibold text-[#0f0c13] transition-opacity hover:opacity-90"
+                    className="inline-flex items-center gap-1.5 rounded-lg bg-[var(--color-text-primary)] px-3 py-1.5 text-xs font-semibold text-[var(--color-text-inverse)] transition-opacity hover:opacity-90"
                   >
                     <span>Open web app</span>
                     <ExternalLink className="h-3 w-3" />

@@ -9,6 +9,7 @@ import { MarketingShell } from "@/components/MarketingShell";
 import { HeroSearchBar } from "@/components/HeroSearchBar";
 import { IsometricHeroVisual } from "@/components/IsometricHeroVisual";
 import { AppCard } from "@/components/AppCard";
+import { ThemeSwitchPill } from "@/components/ThemeSwitchPill";
 
 const catalog = catalogData as unknown as Catalog;
 
@@ -37,10 +38,13 @@ export default function HomePage() {
       {/* Hero Section */}
       <section className="relative overflow-hidden px-4 pb-16 pt-14 text-center sm:px-6 sm:pt-20 lg:px-10">
         <div className="mx-auto max-w-4xl">
-          <p className="san-eyebrow inline-flex items-center gap-2">
-            <span className="h-1.5 w-1.5 rounded-full bg-[var(--color-accent-fill)]" />
-            <span>San Studio · Portfolio &amp; App Store · Santhosh A</span>
-          </p>
+          <div className="flex flex-wrap items-center justify-center gap-3">
+            <p className="san-eyebrow inline-flex items-center gap-2">
+              <span className="h-1.5 w-1.5 rounded-full bg-[var(--color-accent-fill)]" />
+              <span>San Studio · Portfolio &amp; App Store · Santhosh A</span>
+            </p>
+            <ThemeSwitchPill />
+          </div>
 
           <h1 className="mt-5 text-4xl font-semibold leading-[1.02] tracking-[-0.04em] text-[var(--color-text-primary)] sm:text-6xl lg:text-[72px]">
             Software built by Santhosh.
@@ -154,31 +158,31 @@ export default function HomePage() {
             {/* Large Primary Feature Card */}
             <Link
               href="/apps/sanden/"
-              className="group flex flex-col justify-between rounded-xl bg-[#0f0c13] p-6 transition-colors hover:bg-[#15111a] lg:col-span-7"
+              className="group flex flex-col justify-between rounded-xl bg-[var(--color-bg-root)] p-6 transition-colors hover:bg-[var(--color-bg-surface)] lg:col-span-7"
             >
               <div>
                 <div className="flex items-center justify-between">
-                  <span className="rounded border border-[#f5952047] bg-[#f595201a] px-2 py-0.5 font-mono text-[10.5px] uppercase tracking-wider text-[#f59520]">
+                  <span className="rounded border border-[#f5952047] bg-[#f595201a] px-2 py-0.5 font-mono text-[10.5px] uppercase tracking-wider text-[var(--color-accent-primary)]">
                     Flagship · Cross-Platform
                   </span>
-                  <Layers className="h-5 w-5 text-[#a98fc4]" />
+                  <Layers className="h-5 w-5 text-[var(--color-accent-secondary)]" />
                 </div>
-                <h3 className="mt-5 text-2xl font-semibold tracking-tight text-[#f4f0f7] sm:text-3xl">
+                <h3 className="mt-5 text-2xl font-semibold tracking-tight text-[var(--color-text-primary)] sm:text-3xl">
                   SanDen Continuity Hub
                 </h3>
-                <p className="mt-2 max-w-xl text-sm leading-relaxed text-[#bdb4c6]">
+                <p className="mt-2 max-w-xl text-sm leading-relaxed text-[var(--color-text-secondary)]">
                   Pair your Android phone and Windows PC over local Wi-Fi — clipboard sync,
                   instant file transfer, remote media, and workflow guide in one v2.1.0 release.
                 </p>
               </div>
-              <div className="mt-8 flex flex-wrap items-center gap-3 font-mono text-xs text-[#f4f0f7]">
-                <span className="rounded-md border border-[#ece2f814] bg-[#1b1621] px-2.5 py-1">
+              <div className="mt-8 flex flex-wrap items-center gap-3 font-mono text-xs text-[var(--color-text-primary)]">
+                <span className="rounded-md border border-[var(--color-border-default)] bg-[var(--color-bg-elevated)] px-2.5 py-1">
                   Android APK · 10.5 MiB
                 </span>
-                <span className="rounded-md border border-[#ece2f814] bg-[#1b1621] px-2.5 py-1">
+                <span className="rounded-md border border-[var(--color-border-default)] bg-[var(--color-bg-elevated)] px-2.5 py-1">
                   Windows EXE · 75.8 MiB
                 </span>
-                <span className="ml-auto text-[#f59520] group-hover:underline">
+                <span className="ml-auto text-[var(--color-accent-primary)] group-hover:underline">
                   Inspect release →
                 </span>
               </div>
@@ -188,42 +192,42 @@ export default function HomePage() {
             <div className="grid gap-3 sm:gap-4 lg:col-span-5">
               <Link
                 href="/apps/sanfile/"
-                className="group flex flex-col justify-between rounded-xl bg-[#0f0c13] p-6 transition-colors hover:bg-[#15111a]"
+                className="group flex flex-col justify-between rounded-xl bg-[var(--color-bg-root)] p-6 transition-colors hover:bg-[var(--color-bg-surface)]"
               >
                 <div className="flex items-center justify-between">
-                  <span className="font-mono text-[11px] uppercase tracking-wider text-[#34d399]">
+                  <span className="font-mono text-[11px] uppercase tracking-wider text-[var(--color-success)]">
                     Android · Rust + GPU
                   </span>
-                  <Cpu className="h-4 w-4 text-[#34d399]" />
+                  <Cpu className="h-4 w-4 text-[var(--color-success)]" />
                 </div>
                 <div className="mt-3">
-                  <h3 className="text-lg font-semibold text-[#f4f0f7]">SanFile Manager</h3>
-                  <p className="mt-1 text-xs leading-relaxed text-[#bdb4c6]">
+                  <h3 className="text-lg font-semibold text-[var(--color-text-primary)]">SanFile Manager</h3>
+                  <p className="mt-1 text-xs leading-relaxed text-[var(--color-text-secondary)]">
                     Rust Rayon core + OpenGL ES compute + Jetpack Compose smart storage cleaner.
                   </p>
                 </div>
-                <div className="mt-4 font-mono text-xs text-[#a39aad] group-hover:text-[#f4f0f7]">
+                <div className="mt-4 font-mono text-xs text-[var(--color-text-tertiary)] group-hover:text-[var(--color-text-primary)]">
                   Get APK v1.0.0 →
                 </div>
               </Link>
 
               <Link
                 href="/apps/lowspecforge/"
-                className="group flex flex-col justify-between rounded-xl bg-[#0f0c13] p-6 transition-colors hover:bg-[#15111a]"
+                className="group flex flex-col justify-between rounded-xl bg-[var(--color-bg-root)] p-6 transition-colors hover:bg-[var(--color-bg-surface)]"
               >
                 <div className="flex items-center justify-between">
-                  <span className="font-mono text-[11px] uppercase tracking-wider text-[#7da7d9]">
+                  <span className="font-mono text-[11px] uppercase tracking-wider text-[var(--color-info)]">
                     Windows · Performance
                   </span>
-                  <Monitor className="h-4 w-4 text-[#7da7d9]" />
+                  <Monitor className="h-4 w-4 text-[var(--color-info)]" />
                 </div>
                 <div className="mt-3">
-                  <h3 className="text-lg font-semibold text-[#f4f0f7]">LowSpecForge</h3>
-                  <p className="mt-1 text-xs leading-relaxed text-[#bdb4c6]">
+                  <h3 className="text-lg font-semibold text-[var(--color-text-primary)]">LowSpecForge</h3>
+                  <p className="mt-1 text-xs leading-relaxed text-[var(--color-text-secondary)]">
                     Hardware-tuned Windows optimizer and FPS utility built for low-spec rigs.
                   </p>
                 </div>
-                <div className="mt-4 font-mono text-xs text-[#a39aad] group-hover:text-[#f4f0f7]">
+                <div className="mt-4 font-mono text-xs text-[var(--color-text-tertiary)] group-hover:text-[var(--color-text-primary)]">
                   Download EXE →
                 </div>
               </Link>
@@ -232,35 +236,35 @@ export default function HomePage() {
             {/* Bottom 3-Col Row */}
             <Link
               href="/explore/?platform=android"
-              className="group rounded-xl bg-[#0f0c13] p-5 transition-colors hover:bg-[#15111a] lg:col-span-4"
+              className="group rounded-xl bg-[var(--color-bg-root)] p-5 transition-colors hover:bg-[var(--color-bg-surface)] lg:col-span-4"
             >
-              <Smartphone className="h-5 w-5 text-[#34d399]" />
-              <h3 className="mt-4 text-base font-semibold text-[#f4f0f7]">Android Releases</h3>
-              <p className="mt-1 text-xs leading-relaxed text-[#bdb4c6]">
+              <Smartphone className="h-5 w-5 text-[var(--color-success)]" />
+              <h3 className="mt-4 text-base font-semibold text-[var(--color-text-primary)]">Android Releases</h3>
+              <p className="mt-1 text-xs leading-relaxed text-[var(--color-text-secondary)]">
                 CallMind, SanCode, SanFile, SanDen &amp; ALP Connect — direct APKs with hashes.
               </p>
             </Link>
 
             <Link
               href="/web-apps/"
-              className="group rounded-xl bg-[#0f0c13] p-5 transition-colors hover:bg-[#15111a] lg:col-span-4"
+              className="group rounded-xl bg-[var(--color-bg-root)] p-5 transition-colors hover:bg-[var(--color-bg-surface)] lg:col-span-4"
             >
-              <Globe className="h-5 w-5 text-[#a98fc4]" />
-              <h3 className="mt-4 text-base font-semibold text-[#f4f0f7]">
+              <Globe className="h-5 w-5 text-[var(--color-accent-secondary)]" />
+              <h3 className="mt-4 text-base font-semibold text-[var(--color-text-primary)]">
                 {metrics.byPlatform.web} Live Web Apps
               </h3>
-              <p className="mt-1 text-xs leading-relaxed text-[#bdb4c6]">
+              <p className="mt-1 text-xs leading-relaxed text-[var(--color-text-secondary)]">
                 Zero-install HTML utilities, portals, and mini-games runnable directly or downloadable.
               </p>
             </Link>
 
             <Link
               href="/about/"
-              className="group rounded-xl bg-[#0f0c13] p-5 transition-colors hover:bg-[#15111a] lg:col-span-4"
+              className="group rounded-xl bg-[var(--color-bg-root)] p-5 transition-colors hover:bg-[var(--color-bg-surface)] lg:col-span-4"
             >
-              <ShieldCheck className="h-5 w-5 text-[#f59520]" />
-              <h3 className="mt-4 text-base font-semibold text-[#f4f0f7]">SHA-256 Integrity</h3>
-              <p className="mt-1 text-xs leading-relaxed text-[#bdb4c6]">
+              <ShieldCheck className="h-5 w-5 text-[var(--color-accent-primary)]" />
+              <h3 className="mt-4 text-base font-semibold text-[var(--color-text-primary)]">SHA-256 Integrity</h3>
+              <p className="mt-1 text-xs leading-relaxed text-[var(--color-text-secondary)]">
                 Every official release asset is hashed at build time so you can verify exact bytes.
               </p>
             </Link>
@@ -311,7 +315,7 @@ export default function HomePage() {
           <div className="mt-6 flex flex-wrap justify-center gap-3">
             <Link
               href="/explore/"
-              className="inline-flex h-10 items-center rounded-full bg-[#f4f0f7] px-6 text-sm font-semibold text-[#0f0c13] transition-opacity hover:opacity-90"
+              className="inline-flex h-10 items-center rounded-full bg-[var(--color-text-primary)] px-6 text-sm font-semibold text-[var(--color-text-inverse)] transition-opacity hover:opacity-90"
             >
               Explore SanStore
             </Link>

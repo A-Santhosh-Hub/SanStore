@@ -32,13 +32,7 @@ export function SiteHeader({
   ];
 
   return (
-    <header
-      className={
-        mode === "workspace"
-          ? "sticky top-0 z-40 border-b border-[var(--color-border-default)] bg-[color-mix(in_srgb,var(--color-bg-root)_88%,transparent)] backdrop-blur-md"
-          : "sticky top-0 z-40 border-b border-[var(--color-border-default)] bg-[#0f0c13]/80 backdrop-blur-md"
-      }
-    >
+    <header className="sticky top-0 z-40 border-b border-[var(--color-border-default)] bg-[color-mix(in_srgb,var(--color-bg-root)_86%,transparent)] backdrop-blur-md">
       <div className="mx-auto flex h-[52px] max-w-[1440px] items-center justify-between px-4 sm:px-6 lg:px-10">
         <div className="flex items-center gap-6">
           <Link href="/" className="flex items-center gap-2.5 text-[15px] font-semibold tracking-tight text-[var(--color-text-primary)]">
@@ -75,16 +69,32 @@ export function SiteHeader({
             </button>
           )}
 
-          {mode === "workspace" && onToggleTheme && (
+          {onToggleTheme && (
             <button
               type="button"
               onClick={onToggleTheme}
-              aria-label={isDark ? "Switch to Warm Parchment light mode" : "Switch to Obsidian dark mode"}
-              title={isDark ? "Warm Parchment light mode" : "Obsidian dark mode"}
+              aria-label={
+                mode === "workspace"
+                  ? isDark
+                    ? "Switch to Warm Parchment light mode"
+                    : "Switch to Obsidian dark mode"
+                  : isDark
+                  ? "Switch to White theme"
+                  : "Switch to Dark theme"
+              }
+              title={isDark ? "Switch to White theme" : "Switch to Dark theme"}
               className="inline-flex h-8 items-center gap-1.5 rounded-md border border-[var(--color-border-default)] bg-[var(--color-bg-surface)] px-2.5 font-mono text-[11px] text-[var(--color-text-secondary)] transition-colors hover:border-[var(--color-border-hover)] hover:text-[var(--color-text-primary)]"
             >
-              {isDark ? <Sun className="h-3.5 w-3.5" /> : <Moon className="h-3.5 w-3.5" />}
-              <span className="hidden sm:inline">{isDark ? "Parchment" : "Obsidian"}</span>
+              {isDark ? <Sun className="h-3.5 w-3.5 text-[#f59520]" /> : <Moon className="h-3.5 w-3.5 text-[var(--color-accent-secondary)]" />}
+              <span>
+                {mode === "workspace"
+                  ? isDark
+                    ? "Parchment"
+                    : "Obsidian"
+                  : isDark
+                  ? "White"
+                  : "Dark"}
+              </span>
             </button>
           )}
 
@@ -100,11 +110,7 @@ export function SiteHeader({
 
           <Link
             href="/explore/"
-            className={
-              mode === "workspace"
-                ? "inline-flex h-8 items-center rounded-full bg-[var(--color-text-primary)] px-3.5 text-[13px] font-medium text-[var(--color-text-inverse)] transition-opacity hover:opacity-90"
-                : "inline-flex h-8 items-center rounded-full bg-[#f4f0f7] px-3.5 text-[13px] font-medium text-[#0f0c13] transition-opacity hover:opacity-90"
-            }
+            className="inline-flex h-8 items-center rounded-full bg-[var(--color-text-primary)] px-3.5 text-[13px] font-medium text-[var(--color-text-inverse)] transition-opacity hover:opacity-90"
           >
             Browse Store
           </Link>
