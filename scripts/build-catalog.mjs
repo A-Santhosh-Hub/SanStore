@@ -27,9 +27,10 @@ const TAGLINE = {
 const sha = (u) => hashes[u]?.sha256 ?? null;
 const dl = (d) => {
   const rel = relAsset[d.url];
-  const platform = d.type === "apk" ? "android" : d.type === "exe" ? "windows" : d.type === "zip" ? "windows" : "source";
+  const type = d.url.toLowerCase().endsWith(".pdf") ? "pdf" : d.type;
+  const platform = type === "apk" ? "android" : d.type === "exe" ? "windows" : d.type === "zip" ? "windows" : "source";
   return {
-    platform, label: d.label, url: d.url, type: d.type, size_bytes: d.size_bytes_override ?? d.size_bytes ?? null,
+    platform, label: d.label, url: d.url, type, size_bytes: d.size_bytes_override ?? d.size_bytes ?? null,
     sha256: sha(d.url), canonical: !!rel, source: rel ? "github-release" : "repo-file",
     download_count: rel ? rel.downloads : null, signature: "unknown",
   };

@@ -106,6 +106,8 @@ export function ExploreCatalogClient({
             <div className="flex items-center gap-2">
               <SlidersHorizontal className="h-3.5 w-3.5 text-[var(--color-text-tertiary)]" />
               <select
+                id="explore-category-filter"
+                name="category"
                 value={category}
                 onChange={(e) => setCategory(e.target.value)}
                 aria-label="Category filter"
@@ -120,6 +122,8 @@ export function ExploreCatalogClient({
               </select>
 
               <select
+                id="explore-sort-order"
+                name="sort"
                 value={sort}
                 onChange={(e) => setSort(e.target.value as CatalogSort)}
                 aria-label="Sort order"

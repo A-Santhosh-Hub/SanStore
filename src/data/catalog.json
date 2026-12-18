@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-17T15:16:49.993Z",
+  "generated_at": "2026-12-17T17:05:05.483Z",
   "totals": {
     "apps": 68,
     "published": 42,
@@ -9,7 +9,7 @@
       "windows": 4,
       "web": 34
     },
-    "downloads": 35
+    "downloads": 48
   },
   "categories": [
     "Communication",
@@ -73,7 +73,7 @@
           "sha256": "e914c68b179765ad20c71fd6cc885697b417cda98e509a213582834f0c706177",
           "canonical": true,
           "source": "github-release",
-          "download_count": 1,
+          "download_count": 2,
           "signature": "unknown"
         }
       ]
@@ -131,7 +131,7 @@
           "sha256": "78342288bbe6fb4ff6768def391cc8fa27d553b5d75bcac04b9f8075bd0a7ea5",
           "canonical": true,
           "source": "github-release",
-          "download_count": 7,
+          "download_count": 8,
           "signature": "unknown"
         }
       ]
@@ -196,7 +196,7 @@
           "sha256": "29127667dd74bdb7720bec9e7cfb5d05d696cb817f26e6208050c95c60723162",
           "canonical": true,
           "source": "github-release",
-          "download_count": 3,
+          "download_count": 4,
           "signature": "unknown"
         },
         {
@@ -208,19 +208,19 @@
           "sha256": "97e612ced9395b9a9ad8cd861c7e8f715775f6adaecd9d864121741a73d75341",
           "canonical": true,
           "source": "github-release",
-          "download_count": 2,
+          "download_count": 3,
           "signature": "unknown"
         },
         {
           "platform": "source",
           "label": "User guide (PDF)",
           "url": "https://github.com/A-Santhosh-Hub/SanDen-Continuity-Hub/releases/download/v2.1.0/WORKFLOW.pdf",
-          "type": "doc",
+          "type": "pdf",
           "size_bytes": 104242,
           "sha256": "75cc689ad7a5aa11795102c9cd32d921834a3f092dfcafa4372469de586badff",
           "canonical": true,
           "source": "github-release",
-          "download_count": 1,
+          "download_count": 2,
           "signature": "unknown"
         }
       ]
@@ -277,7 +277,7 @@
           "sha256": "9045a81ed6490e78bb848c5512ada953b6a57a779e852f13d3c0e78c7ad0f9a6",
           "canonical": true,
           "source": "github-release",
-          "download_count": 0,
+          "download_count": 1,
           "signature": "unknown"
         }
       ]
@@ -335,7 +335,7 @@
           "sha256": "469d8559520fbc084f726a806f342312e90ec13300a6dc6746ee1c94b8a3eafc",
           "canonical": true,
           "source": "github-release",
-          "download_count": 1,
+          "download_count": 2,
           "signature": "unknown"
         }
       ]
@@ -392,7 +392,7 @@
           "sha256": "87e5313d8335edff02221bd69d6a30c9930dcdc2277d194d2af7557dd8bf7cf0",
           "canonical": true,
           "source": "github-release",
-          "download_count": 1,
+          "download_count": 2,
           "signature": "unknown"
         }
       ]
@@ -448,7 +448,7 @@
           "sha256": "1904f6b3e1c2f2ae9087986287191ca1acc2791cdbd5c52a3128e2ddc6364005",
           "canonical": true,
           "source": "github-release",
-          "download_count": 1,
+          "download_count": 2,
           "signature": "unknown"
         },
         {
@@ -460,7 +460,7 @@
           "sha256": "054926591c0fd3f6c31f35b1c70f3636fad5a4141c9f5bfb4ecc51eaae1e2d72",
           "canonical": true,
           "source": "github-release",
-          "download_count": 2,
+          "download_count": 3,
           "signature": "unknown"
         }
       ]
@@ -516,7 +516,7 @@
           "sha256": "6536bb79343d987fb8b812782f2e0b23a7521b9a93fde6b769750059d6ba32d2",
           "canonical": true,
           "source": "github-release",
-          "download_count": 3,
+          "download_count": 4,
           "signature": "unknown"
         }
       ]
@@ -586,7 +586,7 @@
           "sha256": "488af1ba59487e2bcbc752dd1a52da007dc1030e73129945603856ededbb7140",
           "canonical": true,
           "source": "github-release",
-          "download_count": 3,
+          "download_count": 4,
           "signature": "unknown"
         }
       ]
@@ -644,7 +644,7 @@
           "sha256": "c2b08646546c7958407ee50d1d17b0379d9481d9cb54231e122f1a9559cb7287",
           "canonical": true,
           "source": "github-release",
-          "download_count": 10,
+          "download_count": 11,
           "signature": "unknown"
         }
       ]
